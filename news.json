@@ -1,6 +1,230 @@
 {
-    "updated": "2026-11-16",
+    "updated": "2026-11-23",
     "items": [
+        {
+            "title": {
+                "fr": "Signal limite les captures d’écran pour se protéger de la surveillance par IA",
+                "en": "Signal restricts screenshots to guard against AI surveillance",
+                "es": "Signal limita las capturas de pantalla para protegerse de la vigilancia por IA"
+            },
+            "summary": {
+                "fr": "Signal a annoncé le 21 novembre une restriction des captures d’écran sur ses applications Android et iOS, après l’avoir déjà fait par défaut sur Windows. La messagerie chiffrée qualifie la surveillance par IA de « menace existentielle » pour la vie privée.",
+                "en": "Signal announced on November 21 that it is restricting screenshots on its Android and iOS apps, having already done so by default on Windows. The encrypted messenger calls AI surveillance an 'existential threat' to privacy.",
+                "es": "Signal anunció el 21 de noviembre que restringe las capturas de pantalla en sus aplicaciones de Android e iOS, algo que ya hacía por defecto en Windows. La mensajería cifrada califica la vigilancia por IA de 'amenaza existencial' para la privacidad."
+            },
+            "simple": {
+                "fr": "L’appli de messages secrets Signal empêche de prendre des photos de l’écran, comme un cahier qu’on ferme à clé pour qu’on ne le copie pas.",
+                "en": "The secret-message app Signal now blocks screenshots, like a locked diary that nobody is allowed to copy.",
+                "es": "La aplicación de mensajes secretos Signal ahora bloquea las capturas de pantalla, como un diario cerrado con llave que nadie puede copiar."
+            },
+            "expert": {
+                "fr": "La présidente de Signal, Meredith Whittaker, reconnaît que la mesure reste « incomplète » face aux IA intégrées aux systèmes d’exploitation Windows, Android, macOS et iOS. Un réglage permet de désactiver la restriction, mais Signal prévient que cela « casse nos garanties de confidentialité ». Whittaker dénonce des données « capturées, stockées et rendues accessibles » à des serveurs hors du contrôle de Signal.",
+                "en": "Signal president Meredith Whittaker admits the measure is 'incomplete' against AI built into the Windows, Android, macOS and iOS operating systems. Users can turn the restriction off, but Signal warns that doing so 'breaks our privacy guarantees.' Whittaker says such data gets 'captured, stored, and made accessible' to servers outside Signal's control.",
+                "es": "La presidenta de Signal, Meredith Whittaker, admite que la medida sigue siendo 'incompleta' frente a la IA integrada en los sistemas operativos Windows, Android, macOS e iOS. Se puede desactivar la restricción, pero Signal advierte de que eso 'rompe nuestras garantías de privacidad'. Whittaker denuncia que esos datos quedan 'capturados, almacenados y accesibles' para servidores fuera del control de Signal."
+            },
+            "day": "2026-11-21",
+            "actor": "Signal",
+            "actorSlug": "securite",
+            "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
+            "source": "TechCrunch",
+            "sourceKind": "media"
+        },
+        {
+            "title": {
+                "fr": "Anthropic bondit de 33 % lors de ses débuts à Wall Street",
+                "en": "Anthropic surges 33% in its Wall Street debut",
+                "es": "Anthropic se dispara un 33 % en su debut en Bolsa"
+            },
+            "summary": {
+                "fr": "Anthropic a fait ses débuts au Nasdaq le 19 novembre, avec une action ouverte à 111,50 dollars, 33 % au-dessus du prix d’introduction de 83 dollars. L’entreprise a levé plus de 81 milliards de dollars et sa capitalisation a dépassé 2 000 milliards de dollars dès l’ouverture.",
+                "en": "Anthropic made its Nasdaq debut on November 19, opening at $111.50 a share, 33% above its $83 IPO price. The company raised more than $81 billion, and its market cap topped $2 trillion right at the open.",
+                "es": "Anthropic debutó en el Nasdaq el 19 de noviembre, con la acción abriendo a 111,50 dólares, un 33 % por encima de su precio de salida de 83 dólares. La empresa recaudó más de 81.000 millones de dólares y su capitalización superó los 2 billones de dólares nada más abrir."
+            },
+            "simple": {
+                "fr": "L’entreprise qui fabrique l’assistant Claude est entrée en Bourse et son prix a grimpé d’un tiers en une matinée, comme un ballon qui gonfle vite.",
+                "en": "The company that makes the Claude assistant went public, and its price jumped by a third in one morning, like a balloon swelling fast.",
+                "es": "La empresa del asistente Claude empezó a cotizar y su precio subió un tercio en una mañana, como un globo que se hincha rápido."
+            },
+            "expert": {
+                "fr": "Le prix d’introduction de 83 dollars dépassait la fourchette visée de 70 à 78 dollars. Dario Amodei a évoqué une « course vers le haut » lors de son discours avant l’ouverture. Avec cette capitalisation, Anthropic devance Meta, Tesla et Walmart, et talonne Apple, Amazon, Alphabet, Nvidia et Microsoft ; ses réserves de trésorerie attendues avoisinent 220 milliards de dollars.",
+                "en": "The $83 IPO price came in above the targeted $70-$78 range. CEO Dario Amodei called it a 'race to the top' in his pre-opening-bell remarks. At that valuation, Anthropic outranks Meta, Tesla and Walmart, trailing only Apple, Amazon, Alphabet, Nvidia and Microsoft, with expected cash reserves near $220 billion.",
+                "es": "El precio de salida de 83 dólares superó el rango previsto de 70 a 78 dólares. El consejero delegado Dario Amodei habló de una 'carrera hacia arriba' antes de la apertura. Con esa capitalización, Anthropic supera a Meta, Tesla y Walmart, y solo queda por detrás de Apple, Amazon, Alphabet, Nvidia y Microsoft, con una reserva de caja prevista cercana a los 220.000 millones de dólares."
+            },
+            "day": "2026-11-19",
+            "actor": "Anthropic",
+            "actorSlug": "claude",
+            "url": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
+            "source": "TechCrunch",
+            "sourceKind": "media"
+        },
+        {
+            "title": {
+                "fr": "L’assistant Muse de Meta mélangerait les conversations de ses utilisateurs, selon un rapport",
+                "en": "Meta's Muse assistant is reportedly mixing up users' conversations",
+                "es": "El asistente Muse de Meta mezclaría las conversaciones de sus usuarios, según un informe"
+            },
+            "summary": {
+                "fr": "Selon une enquête de Reuters relayée par TechCrunch le 19 novembre, Muse, l’assistant IA de Meta lancé en septembre et téléchargé plus de 10 millions de fois, mélangerait les conversations de différents comptes et aurait exposé des données privées, dont des soldes bancaires n’appartenant pas aux utilisateurs concernés.",
+                "en": "According to a Reuters investigation relayed by TechCrunch on November 19, Muse, Meta's AI assistant launched in September and downloaded more than 10 million times, has mixed up conversations across different accounts and exposed private data, including bank balances that didn't belong to the users who received them.",
+                "es": "Según una investigación de Reuters recogida por TechCrunch el 19 de noviembre, Muse, el asistente de IA de Meta lanzado en septiembre y descargado más de 10 millones de veces, mezclaría conversaciones de distintas cuentas y habría expuesto datos privados, incluidos saldos bancarios que no pertenecían a quienes los recibieron."
+            },
+            "simple": {
+                "fr": "Meta a un robot qui aide par message, mais il mélange les conversations des gens, comme un facteur qui se trompe de boîte.",
+                "en": "Meta has a messaging robot helper, but it sometimes mixes up people's conversations, like a mail carrier dropping letters in the wrong mailbox.",
+                "es": "Meta tiene un robot que ayuda por mensajes, pero a veces mezcla las conversaciones de la gente, como un cartero que se equivoca de buzón."
+            },
+            "expert": {
+                "fr": "Un salarié de Meta testant une discussion sur la météo a reçu un message mentionnant des soldes de 2722,58 dollars sur un compte Capital One et 5899,57 dollars sur un compte Charles Schwab appartenant à quelqu’un d’autre. Un autre a reçu un rappel pour répondre à un message Signal de sa sœur, qualifiant cela de « violation extrême de la vie privée ».",
+                "en": "One example: a Meta employee testing a weather chat got a message citing a $2,722.58 Capital One balance and a $5,899.57 Charles Schwab balance belonging to someone else. Another employee received a reminder to reply to a sister's Signal message on a personal phone, calling it an 'extreme privacy violation.' Meta says its employees use different versions of Muse than the public.",
+                "es": "Un empleado de Meta que probaba un chat sobre el tiempo recibió un mensaje con un saldo de 2722,58 dólares en una cuenta de Capital One y 5899,57 dólares en una de Charles Schwab que no eran suyos. Otro recibió un recordatorio de responder a un mensaje de Signal de su hermana, y lo calificó de 'violación extrema de la privacidad'."
+            },
+            "day": "2026-11-19",
+            "actor": "Meta",
+            "actorSlug": "meta-ai",
+            "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
+            "source": "TechCrunch",
+            "sourceKind": "media"
+        },
+        {
+            "title": {
+                "fr": "Le Figaro et OpenAI signent un partenariat pour faire découvrir ses articles dans ChatGPT",
+                "en": "Le Figaro and OpenAI strike a deal to surface its stories in ChatGPT",
+                "es": "Le Figaro y OpenAI firman un acuerdo para mostrar sus artículos en ChatGPT"
+            },
+            "summary": {
+                "fr": "Le Groupe Figaro et OpenAI ont annoncé le 18 novembre un partenariat permettant à ChatGPT d’afficher des résumés et extraits des articles du Figaro, avec des liens vers les textes originaux. Le journal garde un contrôle éditorial total et prévoit de déployer ChatGPT Enterprise dans ses équipes.",
+                "en": "Le Groupe Figaro and OpenAI announced a partnership on November 18 that lets ChatGPT show summaries and excerpts of Le Figaro's articles, with links back to the original stories. The newspaper keeps full editorial control and plans to roll out ChatGPT Enterprise across its teams.",
+                "es": "Le Groupe Figaro y OpenAI anunciaron el 18 de noviembre una alianza que permite a ChatGPT mostrar resúmenes y extractos de los artículos de Le Figaro, con enlaces a los textos originales. El periódico conserva el control editorial total y prevé implantar ChatGPT Enterprise en sus equipos."
+            },
+            "simple": {
+                "fr": "Le journal Le Figaro va apparaître dans ChatGPT, comme un grand frère qui raconte à l’ordinateur ce qu’il vient de lire dans le journal.",
+                "en": "The newspaper Le Figaro will show up inside ChatGPT, like a big sibling telling the computer what it just read in the paper.",
+                "es": "El periódico Le Figaro va a aparecer en ChatGPT, como un hermano mayor que cuenta al ordenador lo que acaba de leer."
+            },
+            "expert": {
+                "fr": "Marc Feuillée, PDG du Groupe Figaro, met en avant son équipe de « plus de 600 journalistes ». Varun Shetty, vice-président des partenariats médias chez OpenAI, affirme que l’IA doit aider à découvrir les reportages du Figaro sur « les histoires qui façonnent la France ». L’accord couvre l’actualité, l’économie, la culture et les archives du titre.",
+                "en": "Marc Feuillée, CEO of Groupe Figaro, points to his team of 'more than 600 journalists.' Varun Shetty, OpenAI's VP of Media Partnerships, says AI should help people discover Le Figaro's reporting on 'the stories shaping France.' The deal covers news, business, culture and the paper's archives.",
+                "es": "Marc Feuillée, consejero delegado de Groupe Figaro, destaca su equipo de 'más de 600 periodistas'. Varun Shetty, vicepresidente de Alianzas de Medios de OpenAI, afirma que la IA debe ayudar a descubrir los reportajes de Le Figaro sobre 'las historias que dan forma a Francia'. El acuerdo cubre noticias, economía, cultura y el archivo del diario."
+            },
+            "day": "2026-11-18",
+            "actor": "OpenAI",
+            "actorSlug": "chatgpt",
+            "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership/",
+            "source": "OpenAI",
+            "sourceKind": "officiel"
+        },
+        {
+            "title": {
+                "fr": "Google lance Gemini 4 Neon, moins cher que Claude Opus et presque aussi doué en code",
+                "en": "Google launches Gemini 4 Neon, cheaper than Claude Opus and nearly as good at coding",
+                "es": "Google lanza Gemini 4 Neon, más barato que Claude Opus y casi igual de bueno programando"
+            },
+            "summary": {
+                "fr": "Google a lancé le 18 novembre Gemini 4 Neon, facturé 25 % moins cher que Claude Opus 5.5 par jeton tout en obtenant un score supérieur sur l’indice d’intelligence d’Artificial Analysis (61 contre 59). Le modèle cible les tâches complexes et récurrentes, entre Hydrogen et Carbon dans la gamme Google.",
+                "en": "Google launched Gemini 4 Neon on November 18, priced 25% below Claude Opus 5.5 per token while scoring higher on Artificial Analysis's Intelligence Index (61 versus 59). The model targets harder, recurring tasks, slotting between Hydrogen and Carbon in Google's lineup.",
+                "es": "Google lanzó Gemini 4 Neon el 18 de noviembre, con un precio un 25 % inferior al de Claude Opus 5.5 por token y una puntuación superior en el Índice de Inteligencia de Artificial Analysis (61 frente a 59). El modelo apunta a tareas complejas y recurrentes, entre Hydrogen y Carbon en la gama de Google."
+            },
+            "simple": {
+                "fr": "Google a sorti une aide informatique moins chère, mais presque aussi forte que celle d’Anthropic, comme un vélo neuf presque aussi rapide qu’un vélo cher.",
+                "en": "Google released a cheaper AI helper that's nearly as strong as Anthropic's, like a new bike that's almost as fast as a pricier racing bike.",
+                "es": "Google lanzó una ayuda informática más barata, casi tan potente como la de Anthropic, como una bici nueva casi tan rápida como una bici cara."
+            },
+            "expert": {
+                "fr": "Neon tourne environ 1,9 fois plus vite que Carbon et réduit le coût par tâche de 32 % selon Google. Les abonnés Gemini Pro peuvent choisir Neon dans l’application, tandis que Carbon reste réservé aux abonnés Ultra. Logan Kilpatrick, de Google DeepMind, a reconnu que l’entreprise s’était « un peu trop amusée avec les noms ».",
+                "en": "Neon runs about 1.9 times faster than Carbon and cuts the cost per task by 32%, Google says. Gemini Pro subscribers can pick Neon in the app, while Carbon stays limited to Ultra subscribers. Google DeepMind's Logan Kilpatrick admitted the company had 'a little too much fun with naming.'",
+                "es": "Neon funciona unas 1,9 veces más rápido que Carbon y reduce el coste por tarea un 32 %, según Google. Los suscriptores de Gemini Pro pueden elegir Neon en la aplicación, mientras que Carbon queda limitado a los de Ultra. Logan Kilpatrick, de Google DeepMind, reconoció que la empresa se 'divirtió un poco demasiado con los nombres'."
+            },
+            "day": "2026-11-18",
+            "actor": "Google",
+            "actorSlug": "gemini",
+            "url": "https://venturebeat.com/technology/google-launches-gemini-4-neon-with-opus-5-5-level-coding-performance-at-25-lower-api-token-prices",
+            "source": "VentureBeat",
+            "sourceKind": "media"
+        },
+        {
+            "title": {
+                "fr": "GPT-6.2 Astra d’OpenAI essuie une pluie de critiques des utilisateurs avancés",
+                "en": "OpenAI's GPT-6.2 Astra draws a wave of criticism from power users",
+                "es": "GPT-6.2 Astra de OpenAI recibe una ola de críticas de los usuarios avanzados"
+            },
+            "summary": {
+                "fr": "OpenAI a lancé le 17 novembre ses nouveaux modèles GPT-6.2 Astra et Sol, mais plusieurs utilisateurs expérimentés les ont jugés décevants, l’un d’eux qualifiant Astra de modèle « pratiquement inutilisable ».",
+                "en": "OpenAI launched its new GPT-6.2 Astra and Sol models on November 17, but several experienced users called them disappointing, with one describing Astra as 'essentially unusable.'",
+                "es": "OpenAI lanzó el 17 de noviembre sus nuevos modelos GPT-6.2 Astra y Sol, pero varios usuarios experimentados los calificaron de decepcionantes, y uno describió Astra como 'prácticamente inutilizable'."
+            },
+            "simple": {
+                "fr": "ChatGPT a une nouvelle version, mais des testeurs disent qu’elle marche moins bien, comme un jouet neuf avec un bouton cassé.",
+                "en": "ChatGPT has a new update, but testers who use it a lot say it works worse, like a new toy with a broken button.",
+                "es": "ChatGPT tiene una actualización nueva, pero los usuarios que la prueban mucho dicen que funciona peor, como un juguete nuevo con un botón roto."
+            },
+            "expert": {
+                "fr": "Sur l’API, Astra coûte 8 dollars en entrée et 40 en sortie par million de jetons, contre 2 et 10 pour Sol. Le développeur Theo Browne raconte que, sur une réécriture de code en Rust, Astra n’a pas progressé pendant sept jours puis a produit une version 56 % plus lente. OpenAI affirme pourtant qu’Astra dépasse son prédécesseur GPT-6 Astra sur ses neuf benchmarks internes.",
+                "en": "On the API, Astra costs $8 per million input tokens and $40 output, versus $2 and $10 for Sol. Developer Theo Browne says that in a Rust code rewrite, Astra made no progress for seven days, then produced a version 56% slower. OpenAI says Astra still beats its predecessor, GPT-6 Astra, on all nine of its internal benchmarks.",
+                "es": "En la API, Astra cuesta 8 dólares por millón de tokens de entrada y 40 de salida, frente a 2 y 10 de Sol. El desarrollador Theo Browne cuenta que, en una reescritura de código en Rust, Astra no avanzó durante siete días y luego entregó una versión un 56 % más lenta. OpenAI asegura que Astra supera a su predecesor, GPT-6 Astra, en sus nueve bancos de pruebas internos."
+            },
+            "day": "2026-11-17",
+            "actor": "OpenAI",
+            "actorSlug": "chatgpt",
+            "url": "https://venturebeat.com/technology/essentially-unusable-openai-launches-gpt-6-2-astra-and-sol-to-negative-reception-from-ai-power-users",
+            "source": "VentureBeat",
+            "sourceKind": "media"
+        },
+        {
+            "title": {
+                "fr": "Alibaba lance Qwen4-Max, moins cher mais inégal face à ses rivaux occidentaux",
+                "en": "Alibaba launches Qwen4-Max, cheaper but uneven against Western rivals",
+                "es": "Alibaba lanza Qwen4-Max, más barato pero desigual frente a sus rivales occidentales"
+            },
+            "summary": {
+                "fr": "Alibaba a présenté le 17 novembre Qwen4-Max, son nouveau modèle phare facturé 1,50 dollar en entrée et 4,50 dollars en sortie par million de jetons. Sur le test interne Work360, le coût moyen d’une tâche serait passé de 4,43 à 1,67 dollar, mais les benchmarks indépendants le placent derrière Claude Opus 5.5 et Gemini 4 Carbon.",
+                "en": "Alibaba unveiled Qwen4-Max on November 17, its new flagship model priced at $1.50 per million input tokens and $4.50 per million output tokens. On Alibaba's internal Work360 test, the average task cost reportedly dropped from $4.43 to $1.67, though independent benchmarks still rank it behind Claude Opus 5.5 and Gemini 4 Carbon.",
+                "es": "Alibaba presentó el 17 de noviembre Qwen4-Max, su nuevo modelo insignia, con un precio de 1,50 dólares por millón de tokens de entrada y 4,50 de salida. En la prueba interna Work360 de Alibaba, el coste medio de una tarea habría bajado de 4,43 a 1,67 dólares, aunque los bancos de pruebas independientes lo siguen situando por detrás de Claude Opus 5.5 y Gemini 4 Carbon."
+            },
+            "simple": {
+                "fr": "L’entreprise chinoise Alibaba a sorti une aide informatique moins chère, comme un jouet à petit prix qui ne fait pas tout aussi bien.",
+                "en": "Chinese company Alibaba released a cheaper AI helper, like a bargain toy that doesn't quite work as well as the pricier ones.",
+                "es": "La empresa china Alibaba sacó una ayuda informática más barata, como un juguete de precio bajo que no funciona tan bien como los más caros."
+            },
+            "expert": {
+                "fr": "Contrairement à certains modèles ouverts d’Alibaba, Qwen4-Max reste propriétaire, sans poids téléchargeables. Il repose sur une architecture à mélange d’experts de 2,4 billions de paramètres, dont 71 milliards actifs par jeton. Sur le test Work360, son score grimpe à 52,69 contre 47,74 pour la version précédente Qwen3.8-Max, soit une hausse d’environ 10 %.",
+                "en": "Unlike some of Alibaba's open models, Qwen4-Max remains proprietary, with no downloadable weights. It runs on a 2.4-trillion-parameter mixture-of-experts architecture, with 71 billion parameters active per token. On the Work360 test, its score rose to 52.69 from 47.74 for the prior Qwen3.8-Max, a gain of about 10%.",
+                "es": "A diferencia de algunos modelos abiertos de Alibaba, Qwen4-Max sigue siendo propietario, sin pesos descargables. Funciona con una arquitectura de mezcla de expertos de 2,4 billones de parámetros, de los que 71.000 millones están activos por token. En la prueba Work360, su puntuación subió a 52,69 frente a 47,74 de la versión anterior, Qwen3.8-Max, un aumento de cerca del 10 %."
+            },
+            "day": "2026-11-17",
+            "actor": "Alibaba",
+            "actorSlug": "qwen",
+            "url": "https://venturebeat.com/technology/alibabas-qwen4-max-cuts-ai-task-costs-but-benchmarks-show-an-uneven-challenge-to-frontier-rivals",
+            "source": "VentureBeat",
+            "sourceKind": "media"
+        },
+        {
+            "title": {
+                "fr": "Perplexity lance Multiagent, une équipe de 16 IA pour les tâches les plus complexes",
+                "en": "Perplexity launches Multiagent, a 16-AI team for the toughest tasks",
+                "es": "Perplexity lanza Multiagent, un equipo de 16 IA para las tareas más complejas"
+            },
+            "summary": {
+                "fr": "Perplexity a lancé le 17 novembre Multiagent, un nouveau niveau d’effort pour son agent Computer, réservé aux abonnés Max sur le web. Un agent principal, Claude Fable 5.2, peut coordonner jusqu’à 16 agents travaillant en parallèle, dont par défaut Claude Opus 5.5, GPT 6.1 Sol et Gemini 4 Carbon.",
+                "en": "Perplexity launched Multiagent on November 17, a new effort level for its Computer agent available only to Max subscribers on the web. A lead agent, Claude Fable 5.2, can coordinate up to 16 agents working in parallel, with Claude Opus 5.5, GPT 6.1 Sol and Gemini 4 Carbon as the default team.",
+                "es": "Perplexity lanzó Multiagent el 17 de noviembre, un nuevo nivel de esfuerzo para su agente Computer, disponible solo para suscriptores Max en la web. Un agente líder, Claude Fable 5.2, puede coordinar hasta 16 agentes que trabajan en paralelo, con Claude Opus 5.5, GPT 6.1 Sol y Gemini 4 Carbon como equipo por defecto."
+            },
+            "simple": {
+                "fr": "Perplexity fait travailler plusieurs aides informatiques ensemble sur un même problème, comme une équipe de foot où chaque joueur a un rôle précis.",
+                "en": "Perplexity now gets several AI helpers to work together on one problem, like a soccer team where every player has a specific job.",
+                "es": "Perplexity hace que varias ayudas informáticas trabajen juntas en un mismo problema, como un equipo de fútbol donde cada jugador tiene un papel."
+            },
+            "expert": {
+                "fr": "GPT 6 Astra et Fable 5.2 ne rejoignent l’équipe que sur demande ou si la tâche l’exige. Perplexity cite comme exemples l’analyse de rapports annuels, la diligence sur des données de deals ou la préparation de déclarations fiscales complexes. Si l’utilisateur arrête la conversation, « cela arrête toute l’équipe », précise l’entreprise. Multiagent s’ajoute aux quatre niveaux d’effort lancés en septembre.",
+                "en": "GPT 6 Astra and Fable 5.2 only join the team on request or when a task calls for them. Perplexity cites examples like reviewing annual reports, deal-data-room diligence, and complex tax-return planning. If the user stops the conversation, 'stopping the thread stops the whole team,' the company says. Multiagent sits above the four effort levels launched in September.",
+                "es": "GPT 6 Astra y Fable 5.2 solo se unen al equipo si se solicita o la tarea lo exige. Perplexity cita ejemplos como revisar informes anuales, diligencia sobre datos de operaciones y declaraciones fiscales complejas. Si el usuario detiene la conversación, 'detener el hilo detiene a todo el equipo'. Multiagent se añade a los cuatro niveles de esfuerzo lanzados en septiembre."
+            },
+            "day": "2026-11-17",
+            "actor": "Perplexity",
+            "actorSlug": "perplexity",
+            "url": "https://www.perplexity.ai/hub/blog/introducing-computer-multiagent",
+            "source": "Perplexity",
+            "sourceKind": "officiel"
+        },
         {
             "title": {
                 "fr": "Bruxelles accueille le premier Sommet Apply AI pour doper l’IA en Europe",
@@ -1472,325 +1696,97 @@
             "url": "https://www.anthropic.com/claude-haiku-5-5",
             "source": "Anthropic",
             "sourceKind": "officiel"
-        },
-        {
-            "title": {
-                "fr": "Claude s'installe directement dans Google Docs, Sheets et Slides",
-                "en": "Claude now plugs straight into Google Docs, Sheets and Slides",
-                "es": "Claude se instala directamente en Google Docs, Sheets y Slides"
-            },
-            "summary": {
-                "fr": "Il est désormais possible d'ouvrir Claude directement depuis Google Docs, Sheets et Slides, et inversement d'ouvrir et modifier ces fichiers depuis Claude.",
-                "en": "Claude can now be opened directly inside Google Docs, Sheets and Slides, and conversely those files can be opened and edited from within Claude.",
-                "es": "Ahora se puede abrir Claude directamente desde Google Docs, Sheets y Slides, y también abrir y editar esos archivos desde Claude."
-            },
-            "simple": {
-                "fr": "Claude peut maintenant venir t'aider directement dans tes documents, tableaux et présentations Google, sans changer de fenêtre.",
-                "en": "Claude can now jump right into your Google documents, spreadsheets and slides to help, without switching windows.",
-                "es": "Claude ya puede entrar directamente en tus documentos, hojas de cálculo y presentaciones de Google para ayudarte, sin cambiar de ventana."
-            },
-            "expert": {
-                "fr": "Cette intégration bidirectionnelle réduit l'avantage de proximité dont bénéficiait Gemini au sein de Google Workspace, puisque les clients n'ont plus besoin de rester sur l'outil de Google pour profiter d'une IA liée à leurs fichiers. Pour les entreprises déjà abonnées à Claude, cela facilite l'adoption sans bouleverser leurs habitudes Google.",
-                "en": "The two-way integration chips away at the home-turf advantage Gemini had inside Google Workspace, since customers no longer need to stay in Google's own tools to get an AI that understands their files. For companies already paying for Claude, it lowers the friction of adoption without disrupting their existing Google habits.",
-                "es": "Esta integración en ambos sentidos reduce la ventaja de cercanía que tenía Gemini dentro de Google Workspace, ya que los clientes ya no necesitan quedarse en las herramientas de Google para tener una IA conectada a sus archivos. Para las empresas que ya pagan por Claude, esto facilita su adopción sin cambiar sus hábitos con Google."
-            },
-            "day": "2026-10-07",
-            "actor": "Claude",
-            "actorSlug": "claude",
-            "url": "https://venturebeat.com/technology/you-can-now-open-claude-directly-in-google-docs-sheets-and-slides-and-vice-versa-open-and-edit-the-files-in-claude",
-            "source": "VentureBeat",
-            "sourceKind": "media"
-        },
-        {
-            "title": {
-                "fr": "Mistral Large 4 : la pousse française relance son modèle phare",
-                "en": "Mistral Large 4: France's AI champion refreshes its flagship model",
-                "es": "Mistral Large 4: la startup francesa renueva su modelo insignia"
-            },
-            "summary": {
-                "fr": "Mistral a présenté Mistral Large 4, la nouvelle génération de son modèle phare, dans la catégorie Recherche de son site officiel.",
-                "en": "Mistral unveiled Mistral Large 4, the new generation of its flagship model, listed under the Research section of its official site.",
-                "es": "Mistral presentó Mistral Large 4, la nueva generación de su modelo insignia, dentro de la categoría Investigación de su sitio oficial."
-            },
-            "simple": {
-                "fr": "La startup française de l'IA a sorti un cerveau tout neuf, plus costaud que le précédent.",
-                "en": "The French AI startup built a brand new brain, even stronger than the last one.",
-                "es": "La startup francesa de IA creó un cerebro nuevo, todavía más potente que el anterior."
-            },
-            "expert": {
-                "fr": "Mistral ne détaille pas encore de benchmarks chiffrés dans son annonce, mais ce lancement intervient alors que l'entreprise française cherche à défendre sa place face à Gemini, GPT et Claude sur le marché des grands modèles de langage. Reste à surveiller : les scores de performance indépendants et la disponibilité effective via l'API et Le Chat.",
-                "en": "Mistral's announcement does not yet detail benchmark scores, but the launch comes as the French company tries to defend its spot against Gemini, GPT and Claude in the large language model race. Worth watching: independent performance results and actual availability through the API and Le Chat.",
-                "es": "El anuncio de Mistral no detalla aún resultados de pruebas comparativas, pero llega cuando la empresa francesa busca defender su lugar frente a Gemini, GPT y Claude en la carrera de los grandes modelos de lenguaje. Falta ver los resultados de pruebas independientes y la disponibilidad real vía API y Le Chat."
-            },
-            "day": "2026-10-06",
-            "actor": "Mistral",
-            "actorSlug": "mistral",
-            "url": "https://mistral.ai/news/mistral-large-4/",
-            "source": "Mistral AI",
-            "sourceKind": "officiel"
-        },
-        {
-            "title": {
-                "fr": "Bruxelles réunit en urgence ses experts sur les risques de l'IA de pointe",
-                "en": "Brussels holds emergency meeting on frontier AI risks",
-                "es": "Bruselas convoca una reunión urgente sobre los riesgos de la IA de frontera"
-            },
-            "summary": {
-                "fr": "La Commission européenne a tenu une réunion spéciale de son groupe scientifique consacré à la sécurité et aux risques des modèles d'IA de pointe.",
-                "en": "The European Commission held a special meeting of its Scientific panel dedicated to frontier AI safety and risks.",
-                "es": "La Comisión Europea celebró una reunión especial de su panel científico dedicado a la seguridad y los riesgos de los modelos de IA de frontera."
-            },
-            "simple": {
-                "fr": "Les experts de l'Europe se sont réunis en urgence pour parler des dangers possibles des IA les plus puissantes.",
-                "en": "Europe's experts held an emergency meeting to talk about the possible dangers of the most powerful AIs.",
-                "es": "Los expertos de Europa se reunieron de urgencia para hablar de los posibles peligros de las IA más potentes."
-            },
-            "expert": {
-                "fr": "Ce groupe scientifique conseille la Commission dans la mise en œuvre de l'AI Act, notamment sur les obligations renforcées qui pèsent sur les modèles à usage général présentant un risque systémique. Le caractère exceptionnel de cette réunion, sans précision publique sur son contenu, laisse penser qu'un développement récent côté laboratoires a motivé cette convocation.",
-                "en": "This scientific panel advises the Commission on implementing the AI Act, particularly the stricter obligations placed on general-purpose models deemed to carry systemic risk. The unusual, unscheduled nature of the meeting, with no public detail on its agenda, suggests a recent development among AI labs may have prompted it.",
-                "es": "Este panel científico asesora a la Comisión en la aplicación de la Ley de IA, en particular sobre las obligaciones más estrictas para los modelos de uso general considerados de riesgo sistémico. El carácter inusual de la reunión, sin detalles públicos sobre su contenido, sugiere que un hecho reciente en los laboratorios de IA pudo motivarla."
-            },
-            "day": "2026-10-05",
-            "actor": {
-                "fr": "Europe",
-                "en": "Europe",
-                "es": "Europa"
-            },
-            "actorSlug": "europe",
-            "url": "https://digital-strategy.ec.europa.eu/en/news/commission-holds-special-meeting-scientific-panel-frontier-ai-safety-and-risks",
-            "source": "Commission européenne",
-            "sourceKind": "officiel"
-        },
-        {
-            "day": "2026-10-03",
-            "actor": "OpenAI",
-            "actorSlug": "chatgpt",
-            "url": "https://techcrunch.com/2026/10/03/openai-safety-employee-resigns-claiming-the-companys-culture-is-broken/",
-            "source": "TechCrunch",
-            "sourceKind": "media",
-            "title": {
-                "fr": "Chez OpenAI, un responsable de la sécurité démissionne en dénonçant une 'culture brisée'",
-                "en": "OpenAI safety staffer resigns, calling the company's culture 'broken'",
-                "es": "En OpenAI, un responsable de seguridad dimite y denuncia una 'cultura rota'"
-            },
-            "summary": {
-                "fr": "Un employé chargé de la sécurité chez OpenAI a démissionné en affirmant que la culture de l'entreprise est 'brisée', quelques jours après des informations du Wall Street Journal sur la rupture de liens avec trois chercheurs en sécurité.",
-                "en": "An OpenAI safety employee resigned claiming the company's culture is 'broken', days after the Wall Street Journal reported OpenAI had cut ties with three safety researchers.",
-                "es": "Un empleado de seguridad de OpenAI dimitió afirmando que la cultura de la empresa está 'rota', días después de que el Wall Street Journal informara de la ruptura de relaciones con tres investigadores de seguridad."
-            },
-            "simple": {
-                "fr": "Une personne qui travaillait pour rendre l'IA d'OpenAI plus sûre a quitté l'entreprise en disant que ça n'allait pas bien à l'intérieur.",
-                "en": "Someone whose job was to make OpenAI's AI safer quit, saying things weren't going well inside the company.",
-                "es": "Una persona que trabajaba para que la IA de OpenAI fuera más segura se fue de la empresa diciendo que las cosas no iban bien por dentro."
-            },
-            "expert": {
-                "fr": "Ce départ intervient dans un climat déjà tendu, après que le Wall Street Journal a rapporté la rupture des liens d'OpenAI avec trois chercheurs en sécurité début octobre. Ces épisodes répétés alimentent les critiques sur l'équilibre entre vitesse de déploiement commercial et rigueur des équipes de sécurité chez OpenAI, un sujet scruté de près par les régulateurs et les concurrents.",
-                "en": "The departure comes amid already tense conditions, after the Wall Street Journal reported in early October that OpenAI had cut ties with three safety researchers. These repeated episodes feed criticism over how OpenAI balances the pace of commercial deployment against the rigor of its safety teams, a topic closely watched by regulators and competitors alike.",
-                "es": "La salida llega en un clima ya tenso, después de que el Wall Street Journal informara a principios de octubre de que OpenAI había roto relaciones con tres investigadores de seguridad. Estos episodios repetidos alimentan las críticas sobre el equilibrio entre la velocidad de despliegue comercial y el rigor de los equipos de seguridad de OpenAI, un tema vigilado de cerca por reguladores y competidores."
-            }
-        },
-        {
-            "day": "2026-10-02",
-            "actor": "Anthropic",
-            "actorSlug": "claude",
-            "url": "https://www.anthropic.com/news/claude-frontier-academy",
-            "source": "Anthropic",
-            "sourceKind": "officiel",
-            "title": {
-                "fr": "Anthropic investit 100 millions de dollars pour former 10 000 ingénieurs IA",
-                "en": "Anthropic invests $100 million to train 10,000 AI engineers",
-                "es": "Anthropic invierte 100 millones de dólares para formar a 10.000 ingenieros de IA"
-            },
-            "summary": {
-                "fr": "Anthropic lance la Claude Frontier Academy, un programme doté de 100 millions de dollars pour former 10 000 ingénieurs et combler le manque de talents en IA dans les entreprises.",
-                "en": "Anthropic launched the Claude Frontier Academy, a $100 million program to train 10,000 engineers and close the enterprise AI talent gap.",
-                "es": "Anthropic lanzó la Claude Frontier Academy, un programa de 100 millones de dólares para formar a 10.000 ingenieros y cerrar la brecha de talento en IA empresarial."
-            },
-            "simple": {
-                "fr": "Anthropic va payer pour apprendre à 10 000 personnes à bien travailler avec l'intelligence artificielle.",
-                "en": "Anthropic is going to pay to teach 10,000 people how to work well with artificial intelligence.",
-                "es": "Anthropic va a pagar para enseñar a 10.000 personas a trabajar bien con la inteligencia artificial."
-            },
-            "expert": {
-                "fr": "Face à une pénurie de profils capables de déployer l'IA générative en entreprise, Anthropic mise sur la formation plutôt que sur le seul recrutement pour étendre l'usage de Claude en entreprise. Ce programme à 100 millions de dollars s'inscrit dans une bataille entre OpenAI, Google et Anthropic pour ancrer leurs outils dans les habitudes de travail avant que les entreprises ne choisissent un fournisseur dominant.",
-                "en": "Facing a shortage of people able to deploy generative AI inside companies, Anthropic is betting on training rather than hiring alone to expand Claude's use in the workplace. The $100 million program is part of a broader fight between OpenAI, Google and Anthropic to embed their respective tools into daily work habits before companies settle on one dominant vendor.",
-                "es": "Ante la escasez de perfiles capaces de implementar IA generativa en las empresas, Anthropic apuesta por la formación y no solo por la contratación para extender el uso de Claude en el trabajo. El programa de 100 millones de dólares forma parte de una pugna entre OpenAI, Google y Anthropic por instalar sus herramientas en los hábitos de trabajo antes de que las empresas elijan un proveedor dominante."
-            }
-        },
-        {
-            "day": "2026-10-02",
-            "actor": "Apple",
-            "actorSlug": "securite",
-            "url": "https://techcrunch.com/2026/10/02/apple-says-its-tightening-macos-full-disk-access-controls-due-to-new-risks-from-ai-agents/",
-            "source": "TechCrunch",
-            "sourceKind": "media",
-            "title": {
-                "fr": "Apple verrouille macOS face aux risques posés par les agents IA",
-                "en": "Apple locks down macOS against risks from AI agents",
-                "es": "Apple blinda macOS frente a los riesgos de los agentes de IA"
-            },
-            "summary": {
-                "fr": "Apple annonce un renforcement des contrôles d'accès complet au disque sur macOS, invoquant de nouveaux risques liés aux agents d'intelligence artificielle capables d'agir seuls sur un ordinateur.",
-                "en": "Apple announced tighter Full Disk Access controls on macOS, citing new risks from AI agents capable of acting on their own on a computer.",
-                "es": "Apple anunció controles más estrictos de Acceso Total al Disco en macOS, citando nuevos riesgos derivados de agentes de IA capaces de actuar por sí solos en un ordenador."
-            },
-            "simple": {
-                "fr": "Apple ajoute une nouvelle serrure dans les ordinateurs Mac pour empêcher les robots IA de fouiller partout sans permission.",
-                "en": "Apple is adding a new lock on Mac computers so AI robots can't poke around everywhere without permission.",
-                "es": "Apple añade un nuevo candado en las computadoras Mac para que los robots de IA no puedan hurgar en todo sin permiso."
-            },
-            "expert": {
-                "fr": "Les agents IA autonomes peuvent désormais effectuer des actions système étendues en toute autonomie, ce qui pousse Apple à durcir les permissions d'accès complet au disque sur macOS pour limiter les abus potentiels. Cette décision illustre un mouvement plus large de l'industrie à revoir ses modèles de permissions à mesure que les agents gagnent en capacité d'action réelle sur les appareils des utilisateurs.",
-                "en": "Autonomous AI agents can now carry out extensive system-level actions on their own, pushing Apple to tighten Full Disk Access permissions on macOS to limit potential abuse. The move reflects a broader industry shift toward rethinking permission models as agents gain real ability to act directly on users' devices.",
-                "es": "Los agentes de IA autónomos ya pueden realizar acciones extensas a nivel de sistema por sí mismos, lo que lleva a Apple a endurecer los permisos de Acceso Total al Disco en macOS para limitar posibles abusos. La medida refleja un giro más amplio del sector hacia repensar los modelos de permisos a medida que los agentes ganan capacidad real de actuar sobre los dispositivos de los usuarios."
-            }
-        },
-        {
-            "day": "2026-10-01",
-            "actor": "OpenAI",
-            "actorSlug": "chatgpt",
-            "url": "https://techcrunch.com/2026/10/01/chatgpt-can-now-virtually-try-on-clothes-for-you/",
-            "source": "TechCrunch",
-            "sourceKind": "media",
-            "title": {
-                "fr": "ChatGPT permet désormais d'essayer des vêtements virtuellement",
-                "en": "ChatGPT can now let you virtually try on clothes",
-                "es": "ChatGPT ya permite probarte ropa virtualmente"
-            },
-            "summary": {
-                "fr": "OpenAI ajoute à ChatGPT une fonctionnalité d'essayage virtuel, qui permet aux utilisateurs de visualiser des vêtements sur eux-mêmes avant de les acheter en ligne.",
-                "en": "OpenAI added a virtual try-on feature to ChatGPT, letting users see what clothes would look like on them before buying online.",
-                "es": "OpenAI añadió a ChatGPT una función de prueba virtual que permite a los usuarios ver cómo les quedaría la ropa antes de comprarla en línea."
-            },
-            "simple": {
-                "fr": "ChatGPT peut maintenant te montrer à quoi tu ressemblerais avec un nouveau vêtement, sans même l'essayer pour de vrai !",
-                "en": "ChatGPT can now show you what you'd look like in new clothes, without even trying them on for real!",
-                "es": "ChatGPT ahora puede mostrarte cómo te quedaría una prenda nueva, ¡sin que te la pruebes de verdad!"
-            },
-            "expert": {
-                "fr": "Cette fonctionnalité positionne ChatGPT comme un outil de shopping, en concurrence directe avec les essayages virtuels déjà proposés par certaines plateformes e-commerce. Son adoption dépendra surtout de la fiabilité du rendu visuel et de la capacité d'OpenAI à convaincre les marques de lui fournir des catalogues produits exploitables pour cet usage commercial.",
-                "en": "The feature positions ChatGPT as a shopping tool, directly competing with virtual try-on features already offered by some e-commerce platforms. Adoption will largely hinge on how reliable the visual rendering is and on OpenAI's ability to convince brands to supply usable product catalogs for this commercial use case.",
-                "es": "La función posiciona a ChatGPT como herramienta de compras, compitiendo directamente con las pruebas virtuales que ya ofrecen algunas plataformas de comercio electrónico. Su adopción dependerá sobre todo de la fiabilidad del renderizado visual y de que OpenAI convenza a las marcas de aportar catálogos de producto utilizables para este uso comercial."
-            }
-        },
-        {
-            "day": "2026-10-01",
-            "actor": "Anthropic",
-            "actorSlug": "claude",
-            "url": "https://www.anthropic.com/news/barclays-scales-claude",
-            "source": "Anthropic",
-            "sourceKind": "officiel",
-            "title": {
-                "fr": "La banque Barclays déploie Claude à grande échelle",
-                "en": "Barclays rolls out Claude at scale",
-                "es": "El banco Barclays despliega Claude a gran escala"
-            },
-            "summary": {
-                "fr": "La banque britannique Barclays a annoncé l'extension de son usage de Claude, l'IA d'Anthropic, pour moderniser ses opérations internes et améliorer l'expérience de ses clients.",
-                "en": "British bank Barclays announced it is expanding its use of Claude, Anthropic's AI, to modernize internal operations and improve the client experience.",
-                "es": "El banco británico Barclays anunció que amplía su uso de Claude, la IA de Anthropic, para modernizar sus operaciones internas y mejorar la experiencia de sus clientes."
-            },
-            "simple": {
-                "fr": "Une grande banque anglaise utilise maintenant l'IA Claude pour mieux aider ses clients.",
-                "en": "A big British bank is now using the Claude AI to better help its customers.",
-                "es": "Un gran banco inglés ahora usa la IA Claude para ayudar mejor a sus clientes."
-            },
-            "expert": {
-                "fr": "Ce déploiement à grande échelle illustre la percée de Claude dans le secteur bancaire, un secteur très réglementé où la conformité et la sécurité des données pèsent lourd dans le choix d'un fournisseur d'IA. Pour Anthropic, chaque référence client de ce calibre sert d'argument commercial face à Microsoft et Google dans la course aux contrats d'entreprise.",
-                "en": "The large-scale rollout highlights Claude's inroads into banking, a heavily regulated sector where compliance and data security weigh heavily on the choice of an AI vendor. For Anthropic, every customer reference of this size serves as a selling point against Microsoft and Google in the race for enterprise contracts.",
-                "es": "Este despliegue a gran escala muestra el avance de Claude en la banca, un sector muy regulado donde el cumplimiento normativo y la seguridad de los datos pesan mucho en la elección de un proveedor de IA. Para Anthropic, cada referencia de cliente de este calibre sirve de argumento comercial frente a Microsoft y Google en la carrera por los contratos empresariales."
-            }
         }
     ],
     "quiz": [
         {
             "q": {
-                "fr": "Que peut maintenant faire Muse, l’assistant IA de Meta, pour ses abonnés payants aux États-Unis ?",
-                "en": "What can Meta's AI assistant Muse now do for its paying US subscribers?",
-                "es": "¿Qué puede hacer ahora Muse, el asistente de IA de Meta, por sus suscriptores de pago en EE. UU.?"
+                "fr": "De combien le prix de l’action d’Anthropic a-t-il augmenté le jour de son entrée en Bourse ?",
+                "en": "How much did Anthropic's stock price rise on its first day of trading?",
+                "es": "¿Cuánto subió el precio de la acción de Anthropic el día de su debut en Bolsa?"
             },
             "choices": [
                 {
-                    "fr": "Faire du vélo à leur place dans la rue",
-                    "en": "Ride a bike for them in the street",
-                    "es": "Montar en bici por ellos en la calle"
+                    "fr": "Environ 20 %",
+                    "en": "About 20%",
+                    "es": "Alrededor del 20 %"
                 },
                 {
-                    "fr": "Piloter leur voiture jusqu’au travail",
-                    "en": "Drive their car to work",
-                    "es": "Conducir su coche hasta el trabajo"
+                    "fr": "Environ 33 %",
+                    "en": "About 33%",
+                    "es": "Alrededor del 33 %"
                 },
                 {
-                    "fr": "Téléphoner à des commerces américains à leur place",
-                    "en": "Call US businesses on their behalf",
-                    "es": "Llamar por ellos a comercios de EE. UU."
-                }
-            ],
-            "answer": 2,
-            "why": {
-                "fr": "Depuis le 12 novembre, tout abonné payant de Muse peut lui demander d’appeler des commerces américains, par exemple pour prendre un rendez-vous.",
-                "en": "Since November 12, any paying Muse subscriber can have it call US businesses, for instance to book an appointment.",
-                "es": "Desde el 12 de noviembre, cualquier suscriptor de pago de Muse puede pedirle que llame a comercios de EE. UU., por ejemplo para pedir una cita."
-            }
-        },
-        {
-            "q": {
-                "fr": "Qu’a annoncé Google à propos de Gemini 4 Carbon le 10 novembre ?",
-                "en": "What did Google announce about Gemini 4 Carbon on November 10?",
-                "es": "¿Qué anunció Google sobre Gemini 4 Carbon el 10 de noviembre?"
-            },
-            "choices": [
-                {
-                    "fr": "Il devient accessible à tout le monde, moins cher que Claude pendant le lancement",
-                    "en": "It becomes available to everyone, cheaper than Claude during launch",
-                    "es": "Se vuelve accesible para todos, más barato que Claude durante el lanzamiento"
-                },
-                {
-                    "fr": "Il remplace tous les employés de Google",
-                    "en": "It replaces all of Google's employees",
-                    "es": "Reemplaza a todos los empleados de Google"
-                },
-                {
-                    "fr": "Il ne fonctionne plus que hors ligne",
-                    "en": "It now only works offline",
-                    "es": "Ahora solo funciona sin conexión"
-                }
-            ],
-            "answer": 0,
-            "why": {
-                "fr": "Gemini 4 Carbon est passé en accès public le 10 novembre, avec un prix de lancement quatre fois inférieur à celui de Claude Fable 5.2.",
-                "en": "Gemini 4 Carbon went public on November 10, with a launch price four times lower than Claude Fable 5.2's.",
-                "es": "Gemini 4 Carbon pasó a acceso público el 10 de noviembre, con un precio de lanzamiento cuatro veces inferior al de Claude Fable 5.2."
-            }
-        },
-        {
-            "q": {
-                "fr": "Dans quelle fourchette de prix Anthropic a-t-elle fixé ses actions pour le roadshow de son entrée en bourse ?",
-                "en": "What price range did Anthropic set for its shares ahead of its IPO roadshow?",
-                "es": "¿En qué rango de precio fijó Anthropic sus acciones para el roadshow de su salida a bolsa?"
-            },
-            "choices": [
-                {
-                    "fr": "Entre 40 et 50 dollars",
-                    "en": "Between $40 and $50",
-                    "es": "Entre 40 y 50 dólares"
-                },
-                {
-                    "fr": "Entre 70 et 78 dollars",
-                    "en": "Between $70 and $78",
-                    "es": "Entre 70 y 78 dólares"
-                },
-                {
-                    "fr": "Entre 120 et 140 dollars",
-                    "en": "Between $120 and $140",
-                    "es": "Entre 120 y 140 dólares"
+                    "fr": "Environ 50 %",
+                    "en": "About 50%",
+                    "es": "Alrededor del 50 %"
                 }
             ],
             "answer": 1,
             "why": {
-                "fr": "Le 10 novembre, Anthropic a lancé son roadshow en proposant 825 millions d’actions entre 70 et 78 dollars pièce, avant une cotation visée au Nasdaq sous le symbole ANT.",
-                "en": "On November 10, Anthropic launched its roadshow offering 825 million shares priced between $70 and $78 each, ahead of a targeted Nasdaq listing under the ticker ANT.",
-                "es": "El 10 de noviembre, Anthropic lanzó su roadshow ofreciendo 825 millones de acciones entre 70 y 78 dólares cada una, antes de su esperada cotización en el Nasdaq bajo el símbolo ANT."
+                "fr": "L’action a ouvert à 111,50 dollars, 33 % au-dessus de son prix d’introduction de 83 dollars.",
+                "en": "The stock opened at $111.50, 33% above its $83 IPO price.",
+                "es": "La acción abrió a 111,50 dólares, un 33 % por encima de su precio de salida de 83 dólares."
+            }
+        },
+        {
+            "q": {
+                "fr": "Quel est l’argument principal de Google pour vendre Gemini 4 Neon face à Claude Opus 5.5 ?",
+                "en": "What is Google's main pitch for Gemini 4 Neon against Claude Opus 5.5?",
+                "es": "¿Cuál es el argumento principal de Google para vender Gemini 4 Neon frente a Claude Opus 5.5?"
+            },
+            "choices": [
+                {
+                    "fr": "Il est 25 % moins cher par jeton tout en obtenant un meilleur score sur l’indice d’intelligence",
+                    "en": "It is 25% cheaper per token while scoring higher on the Intelligence Index",
+                    "es": "Es un 25 % más barato por token y obtiene una puntuación mayor en el Índice de Inteligencia"
+                },
+                {
+                    "fr": "Il est gratuit pour tous les utilisateurs",
+                    "en": "It is free for all users",
+                    "es": "Es gratis para todos los usuarios"
+                },
+                {
+                    "fr": "Il fonctionne uniquement sans connexion internet",
+                    "en": "It only works without an internet connection",
+                    "es": "Solo funciona sin conexión a internet"
+                }
+            ],
+            "answer": 0,
+            "why": {
+                "fr": "Gemini 4 Neon coûte 25 % moins cher qu’Opus 5.5 par jeton et obtient un score de 61 contre 59 sur l’indice d’intelligence d’Artificial Analysis.",
+                "en": "Gemini 4 Neon costs 25% less than Opus 5.5 per token and scores 61 versus 59 on Artificial Analysis's Intelligence Index.",
+                "es": "Gemini 4 Neon cuesta un 25 % menos que Opus 5.5 por token y obtiene una puntuación de 61 frente a 59 en el Índice de Inteligencia de Artificial Analysis."
+            }
+        },
+        {
+            "q": {
+                "fr": "Selon le test interne Work360 d’Alibaba, de combien le coût moyen d’une tâche a-t-il baissé avec Qwen4-Max ?",
+                "en": "According to Alibaba's internal Work360 test, how much did the average task cost drop with Qwen4-Max?",
+                "es": "Según la prueba interna Work360 de Alibaba, ¿cuánto bajó el coste medio de una tarea con Qwen4-Max?"
+            },
+            "choices": [
+                {
+                    "fr": "Il a doublé, de 1,67 à 4,43 dollars",
+                    "en": "It doubled, from $1.67 to $4.43",
+                    "es": "Se duplicó, de 1,67 a 4,43 dólares"
+                },
+                {
+                    "fr": "Il n’a pas changé",
+                    "en": "It did not change",
+                    "es": "No cambió"
+                },
+                {
+                    "fr": "Il est passé de 4,43 à 1,67 dollar, une baisse d’environ 62 %",
+                    "en": "It dropped from $4.43 to $1.67, a cut of about 62%",
+                    "es": "Bajó de 4,43 a 1,67 dólares, una caída de alrededor del 62 %"
+                }
+            ],
+            "answer": 2,
+            "why": {
+                "fr": "Sur le test Work360 d’Alibaba, le coût moyen d’une tâche serait passé de 4,43 à 1,67 dollar, soit une baisse d’environ 62 %.",
+                "en": "On Alibaba's Work360 test, the average task cost reportedly dropped from $4.43 to $1.67, a cut of about 62%.",
+                "es": "En la prueba Work360 de Alibaba, el coste medio de una tarea habría bajado de 4,43 a 1,67 dólares, una caída de alrededor del 62 %."
             }
         }
     ]
