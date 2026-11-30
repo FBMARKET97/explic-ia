@@ -1,6 +1,230 @@
 {
-    "updated": "2026-11-23",
+    "updated": "2026-11-30",
     "items": [
+        {
+            "day": "2026-11-30",
+            "actor": "Anthropic",
+            "actorSlug": "claude",
+            "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+            "source": "TechCrunch",
+            "sourceKind": "media",
+            "title": {
+                "fr": "Anthropic retarde son prochain modèle et réclame des lois pour freiner la course à l'IA",
+                "en": "Anthropic delays its next model and calls for laws to slow the AI race",
+                "es": "Anthropic retrasa su próximo modelo y pide leyes para frenar la carrera de la IA"
+            },
+            "summary": {
+                "fr": "Anthropic a retardé d'au moins six semaines l'entraînement de son prochain modèle, pour renforcer la sécurité de ses poids et la qualité de son alignement. Son PDG Dario Amodei appelle en parallèle à des lois obligeant les entreprises d'IA à ralentir au-delà de certains seuils de capacité.",
+                "en": "Anthropic has delayed the pretraining of its next model by at least six weeks to strengthen the security of its model weights and the quality of its alignment work. CEO Dario Amodei is also calling for laws that would force AI companies to slow down once their models cross certain capability thresholds.",
+                "es": "Anthropic ha retrasado al menos seis semanas el entrenamiento de su próximo modelo para reforzar la seguridad de sus pesos y la calidad de su alineación. Su consejero delegado, Dario Amodei, pide además leyes que obliguen a las empresas de IA a frenar al superar ciertos umbrales de capacidad."
+            },
+            "simple": {
+                "fr": "Anthropic a mis sa nouvelle IA en pause six semaines, comme un élève qui range ses affaires avant de continuer son devoir en toute sécurité.",
+                "en": "Anthropic paused its newest AI for six weeks, like a student tidying their desk before finishing homework safely.",
+                "es": "Anthropic puso en pausa su nueva IA durante seis semanas, como un alumno que ordena su mesa antes de terminar los deberes con cuidado."
+            },
+            "expert": {
+                "fr": "Plus de 100 employés ont été réaffectés à l'alignement et à la sécurité. Amodei propose un délai légal de 60 à 90 jours avant qu'un modèle plus puissant n'entraîne son successeur ; en interne, Anthropic ne s'impose que 14 jours. L'évaluateur indépendant METR juge que les progrès de capacité ont presque doublé en un an.",
+                "en": "More than 100 staff were shifted to alignment and security work. Amodei proposes a legal 60-to-90-day wait before a more powerful model trains its successor, yet Anthropic's own internal rule is just 14 days. Independent evaluator METR found Anthropic's capability progress nearly doubled over the past year.",
+                "es": "Más de 100 empleados fueron reasignados a alineación y seguridad. Amodei propone una espera legal de 60 a 90 días antes de que un modelo más potente entrene a su sucesor, pero la propia regla interna de Anthropic es de solo 14 días. El evaluador independiente METR calcula que su progreso en capacidades casi se duplicó en un año."
+            }
+        },
+        {
+            "day": "2026-11-30",
+            "actor": "Google",
+            "actorSlug": "gemini",
+            "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+            "source": "TechCrunch",
+            "sourceKind": "media",
+            "title": {
+                "fr": "Google recule sur l'utilisation de l'historique de recherche pour entraîner son IA",
+                "en": "Google reverses policy on using search history to train its AI",
+                "es": "Google da marcha atrás en el uso del historial de búsqueda para entrenar su IA"
+            },
+            "summary": {
+                "fr": "Google permettra désormais aux utilisateurs de conserver leur historique de recherche sans que celui-ci serve à entraîner ses modèles d'IA génératifs, un choix jusqu'ici impossible à dissocier. Le nouveau réglage sera déployé progressivement dans le monde entier.",
+                "en": "Google will now let users keep their search history without having it used to train its generative AI models, a choice that was previously impossible to separate. The new setting will roll out globally over the coming months.",
+                "es": "Google permitirá ahora a los usuarios conservar su historial de búsqueda sin que este se use para entrenar sus modelos de IA generativa, una opción que antes era imposible separar. El nuevo ajuste se implantará progresivamente en todo el mundo."
+            },
+            "simple": {
+                "fr": "Google va laisser chacun garder son carnet de recherches secret, comme un journal intime qu'on peut fermer à clé sans tout effacer.",
+                "en": "Google will let people keep their search diary private, like a locked journal they can close without erasing the pages.",
+                "es": "Google dejará que cada persona guarde su historial de búsqueda en secreto, como un diario cerrado con llave que no se borra."
+            },
+            "expert": {
+                "fr": "La politique d'origine couvrait Recherche, Maps, Shopping, Google Flights, Hotels, News et Translate, sans option de retrait isolée. Le revirement suit les critiques de l'Electronic Frontier Foundation et de la Consumer Federation of America, ainsi qu'une enquête du cabinet Migliaccio & Rathod ouverte le 26 août.",
+                "en": "The original policy covered Search, Maps, Shopping, Google Flights, Hotels, News and Translate, with no standalone opt-out. The reversal follows criticism from the Electronic Frontier Foundation and the Consumer Federation of America, plus an investigation the law firm Migliaccio & Rathod opened on August 26.",
+                "es": "La política original abarcaba Búsqueda, Maps, Shopping, Google Flights, Hotels, News y Translate, sin una opción de exclusión independiente. El giro llega tras las críticas de la Electronic Frontier Foundation y la Consumer Federation of America, y una investigación abierta el 26 de agosto por el bufete Migliaccio & Rathod."
+            }
+        },
+        {
+            "day": "2026-11-30",
+            "actor": "Amazon",
+            "actorSlug": "monde",
+            "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+            "source": "TechCrunch",
+            "sourceKind": "media",
+            "title": {
+                "fr": "Amazon lance des alternatives IA à Word, Excel et PowerPoint",
+                "en": "Amazon launches AI alternatives to Word, Excel and PowerPoint",
+                "es": "Amazon lanza alternativas con IA a Word, Excel y PowerPoint"
+            },
+            "summary": {
+                "fr": "AWS a présenté Quick Docs, Quick Sheets et Quick Slides, des applications de bureautique pilotées par des agents IA capables de modifier des documents, laisser des commentaires et suivre les retours des utilisateurs. Elles s'intègrent à sa plateforme Quick, facturée à partir de 20 dollars par utilisateur et par mois.",
+                "en": "AWS unveiled Quick Docs, Quick Sheets and Quick Slides, office apps run by AI agents that can edit documents, leave comments and act on user feedback. They plug into its Quick platform, priced from $20 per user per month.",
+                "es": "AWS presentó Quick Docs, Quick Sheets y Quick Slides, aplicaciones de ofimática gestionadas por agentes de IA capaces de editar documentos, dejar comentarios y actuar según los comentarios de los usuarios. Se integran en su plataforma Quick, con precios desde 20 dólares por usuario al mes."
+            },
+            "simple": {
+                "fr": "Amazon a créé des robots qui écrivent et corrigent des documents de bureau, comme un camarade de classe qui t'aide à finir ton exposé.",
+                "en": "Amazon built robot helpers that write and fix office documents, like a classmate who helps you finish your school project.",
+                "es": "Amazon creó ayudantes robot que escriben y corrigen documentos de oficina, como un compañero de clase que te ayuda a terminar tu trabajo."
+            },
+            "expert": {
+                "fr": "Quick Docs entrera en préversion en décembre, Quick Sheets et Quick Slides suivront en janvier 2027. AWS avait déjà tenté une offre bureautique avec WorkDocs, arrêtée faute de succès. OpenAI a lancé Space et Pages dans ChatGPT en septembre, et Anthropic propose déjà Docs et Slides dans Claude.",
+                "en": "Quick Docs enters preview in December, with Quick Sheets and Quick Slides following in January 2027. AWS previously tried office software with WorkDocs, which was shut down for lack of traction. OpenAI introduced Space and Pages in ChatGPT in September, and Anthropic already offers Docs and Slides inside Claude.",
+                "es": "Quick Docs entrará en vista previa en diciembre, y Quick Sheets y Quick Slides llegarán en enero de 2027. AWS ya había probado software de ofimática con WorkDocs, cancelado por falta de éxito. OpenAI introdujo Space y Pages en ChatGPT en septiembre, y Anthropic ya ofrece Docs y Slides dentro de Claude."
+            }
+        },
+        {
+            "day": "2026-11-30",
+            "actor": "Mistral AI",
+            "actorSlug": "mistral",
+            "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+            "source": "Mistral AI",
+            "sourceKind": "officiel",
+            "title": {
+                "fr": "Mistral AI dévoile Clipstral, un petit modèle capable de comprendre texte, image et vidéo",
+                "en": "Mistral AI unveils Clipstral, a small model that understands text, images and video",
+                "es": "Mistral AI presenta Clipstral, un modelo pequeño que entiende texto, imágenes y vídeo"
+            },
+            "summary": {
+                "fr": "Mistral AI a lancé Clipstral, un modèle ouvert de 1,2 milliard de paramètres qui place images, vidéos et textes en plusieurs langues dans le même espace numérique pour les comparer entre eux. Ses poids sont disponibles gratuitement sous licence Apache 2.0.",
+                "en": "Mistral AI has launched Clipstral, an open 1.2-billion-parameter model that places images, videos and multilingual text into the same digital space so they can be compared with each other. Its weights are freely available under the Apache 2.0 license.",
+                "es": "Mistral AI ha lanzado Clipstral, un modelo abierto de 1200 millones de parámetros que coloca imágenes, vídeos y texto en varios idiomas en el mismo espacio digital para poder compararlos entre sí. Sus pesos están disponibles gratis bajo licencia Apache 2.0."
+            },
+            "simple": {
+                "fr": "Mistral a créé une IA qui range images, vidéos et mots dans le même tiroir, comme un grand classeur qui trie tout par famille.",
+                "en": "Mistral built an AI that files pictures, videos and words into the same drawer, like a big cabinet that sorts everything by type.",
+                "es": "Mistral creó una IA que guarda fotos, vídeos y palabras en el mismo cajón, como un armario grande que ordena todo por familias."
+            },
+            "expert": {
+                "fr": "Clipstral tourne sur un seul GPU Nvidia H100 ou H200 et dépasse Qwen3-VL-Embedding-2B sur la recherche d'images (80,2 % contre 77,5 %) et de vidéos (64,0 % contre 61,9 %). En recherche multilingue sur 36 langues, il devance tous les modèles de moins de 4 milliards de paramètres.",
+                "en": "Clipstral runs on a single Nvidia H100 or H200 GPU and beats Qwen3-VL-Embedding-2B on image retrieval (80.2% vs. 77.5%) and video retrieval (64.0% vs. 61.9%). On multilingual retrieval across 36 languages, it leads every model under 4 billion parameters.",
+                "es": "Clipstral funciona en una sola GPU Nvidia H100 o H200 y supera a Qwen3-VL-Embedding-2B en recuperación de imágenes (80,2% frente a 77,5%) y de vídeos (64,0% frente a 61,9%). En recuperación multilingüe en 36 idiomas, supera a todos los modelos de menos de 4000 millones de parámetros."
+            }
+        },
+        {
+            "day": "2026-11-25",
+            "actor": "Perplexity",
+            "actorSlug": "perplexity",
+            "url": "https://perplexity.ai/hub/blog/perplexity-pro-now-includes-weekly-computer-usage",
+            "source": "Perplexity",
+            "sourceKind": "officiel",
+            "title": {
+                "fr": "Perplexity Pro inclut désormais un usage hebdomadaire gratuit de son agent Computer",
+                "en": "Perplexity Pro now includes free weekly use of its Computer agent",
+                "es": "Perplexity Pro ya incluye uso semanal gratuito de su agente Computer"
+            },
+            "summary": {
+                "fr": "Perplexity intègre désormais un quota hebdomadaire gratuit de son agent Computer dans tous les abonnements Pro payants, alors qu'aucun usage n'était inclus auparavant. Le compteur se réinitialise chaque semaine et n'est pas reporté s'il n'est pas utilisé.",
+                "en": "Perplexity now bundles a free weekly quota of its Computer agent into every paid Pro subscription, where previously no usage was included at all. The meter resets each week and unused usage does not carry over.",
+                "es": "Perplexity incluye ahora una cuota semanal gratuita de su agente Computer en todas las suscripciones Pro de pago, cuando antes no se incluía ningún uso. El contador se reinicia cada semana y el uso no utilizado no se acumula."
+            },
+            "simple": {
+                "fr": "L'assistant de Perplexity travaille seul chaque semaine gratuitement, comme un robot ménager qui range la maison sans qu'on le paie chaque fois.",
+                "en": "Perplexity's helper can now work alone every week for free, like a robot cleaner that tidies the house without being paid each time.",
+                "es": "El ayudante de Perplexity ya trabaja solo cada semana gratis, como un robot de limpieza que ordena la casa sin que le paguen cada vez."
+            },
+            "expert": {
+                "fr": "L'usage inclus fonctionne d'abord en mode Light, le niveau de raisonnement le plus léger ; les niveaux Standard, Pro et Ultra ne s'activent qu'avec des crédits achetés en plus. Le quota démarre à la première tâche de la semaine et se réinitialise sept jours plus tard, sans report du solde non utilisé.",
+                "en": "The included usage runs only at the Light effort level, the lightest reasoning tier; the Standard, Pro and Ultra levels unlock only once the account holds purchased credits. The weekly quota starts with a user's first task and resets seven days later, with no rollover of unused usage.",
+                "es": "El uso incluido funciona solo en el nivel de esfuerzo Light, el de razonamiento más ligero; los niveles Standard, Pro y Ultra solo se activan con créditos comprados aparte. La cuota semanal comienza con la primera tarea del usuario y se reinicia siete días después, sin acumular lo no usado."
+            }
+        },
+        {
+            "day": "2026-11-25",
+            "actor": "Perplexity",
+            "actorSlug": "perplexity",
+            "url": "https://perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine",
+            "source": "Perplexity",
+            "sourceKind": "officiel",
+            "title": {
+                "fr": "Perplexity lance Time Machine pour figer le web à une date précise",
+                "en": "Perplexity launches Time Machine to freeze the web at a chosen date",
+                "es": "Perplexity lanza Time Machine para congelar la web en una fecha exacta"
+            },
+            "summary": {
+                "fr": "Perplexity a lancé Time Machine, une fonction de ses API Search et Context qui permet de ne consulter le web que tel qu'il existait à une date choisie, jusqu'à 365 jours en arrière. Elle sert notamment à entraîner des IA sans leur laisser voir les réponses déjà connues.",
+                "en": "Perplexity has launched Time Machine, a feature of its Search and Context APIs that limits results to the web as it existed on a chosen date, up to 365 days back. It is meant partly for training AI without letting it see answers it already knows.",
+                "es": "Perplexity ha lanzado Time Machine, una función de sus API Search y Context que limita los resultados a la web tal como existía en una fecha elegida, hasta 365 días atrás. Sirve, entre otras cosas, para entrenar IA sin que vea respuestas que ya conoce."
+            },
+            "simple": {
+                "fr": "Perplexity a construit une machine à remonter le temps sur internet, comme un album photo qui montre exactement à quoi ressemblait une page avant.",
+                "en": "Perplexity built a time machine for the internet, like a photo album that shows exactly what a page looked like before.",
+                "es": "Perplexity creó una máquina del tiempo para internet, como un álbum de fotos que muestra justo cómo era una página antes."
+            },
+            "expert": {
+                "fr": "Testée sur l'entraînement d'un modèle GLM-5.3 Flash à prévoir des événements politiques de 2026, la méthode a fait grimper le score de fiabilité de 0,77 à 0,80, au-dessus du marché de prédiction Polymarket. Face à l'outil concurrent Exa Snapshot, Time Machine n'a laissé passer du contenu postérieur à la date choisie que sur 0,5 % des pages, un taux plus bas que celui d'Exa.",
+                "en": "Tested on training a GLM-5.3 Flash model to forecast 2026 political events, the method lifted the reward score from 0.77 to 0.80, above the Polymarket prediction market. Against rival tool Exa Snapshot, Time Machine let post-cutoff content slip through on under 0.5% of pages, a lower rate than Exa's.",
+                "es": "Probado al entrenar un modelo GLM-5.3 Flash para prever eventos políticos de 2026, el método elevó la puntuación de fiabilidad de 0,77 a 0,80, por encima del mercado de predicción Polymarket. Frente a la herramienta rival Exa Snapshot, Time Machine dejó pasar contenido posterior a la fecha elegida en menos del 0,5% de las páginas, una tasa menor que la de Exa."
+            }
+        },
+        {
+            "day": "2026-11-25",
+            "actor": "Anthropic",
+            "actorSlug": "claude",
+            "url": "https://venturebeat.com/technology/mcp-servers-can-now-deliver-ai-agent-skills-changing-what-companies-approve-when-they-connect-one",
+            "source": "VentureBeat",
+            "sourceKind": "media",
+            "title": {
+                "fr": "Les serveurs MCP peuvent désormais livrer des compétences à Claude, pas seulement des outils",
+                "en": "MCP servers can now deliver skills to Claude, not just tools",
+                "es": "Los servidores MCP ya pueden entregar habilidades a Claude, no solo herramientas"
+            },
+            "summary": {
+                "fr": "Anthropic a ajouté les « Skills » au protocole MCP de Claude et Claude Code : les serveurs peuvent désormais fournir, en plus de leurs outils, des instructions de travail réutilisables que l'IA charge seulement en cas de besoin. La fonction est en bêta publique, activée par défaut pour les offres Pro, Max et Ultra.",
+                "en": "Anthropic has added Skills to Claude and Claude Code's MCP protocol: servers can now supply, alongside their tools, reusable work instructions that the AI loads only when needed. The feature is in public beta, on by default for Pro, Max and Ultra plans.",
+                "es": "Anthropic ha añadido Skills al protocolo MCP de Claude y Claude Code: los servidores ya pueden ofrecer, además de sus herramientas, instrucciones de trabajo reutilizables que la IA carga solo cuando las necesita. La función está en beta pública, activada por defecto en los planes Pro, Max y Ultra."
+            },
+            "simple": {
+                "fr": "Claude peut maintenant recevoir des fiches de conseils de ses outils, comme une recette qui accompagne le plat tout prêt qu'on vient d'acheter.",
+                "en": "Claude can now get instruction cards from its tools, like a recipe that comes bundled with a ready-made meal you just bought.",
+                "es": "Claude ya puede recibir fichas de consejos de sus herramientas, como una receta que viene junto a la comida ya preparada que compraste."
+            },
+            "expert": {
+                "fr": "Avant, approuver un serveur MCP revenait à approuver ce que ses outils pouvaient faire ; il faut désormais aussi approuver les instructions qu'il donne à l'agent, selon le directeur technique de StackOne Guillaume Lebedel. Chaque compétence exige une validation explicite avant toute exécution de code, renouvelée si ses fichiers changent. Shopify, HubSpot et Atlassian figurent parmi les premiers partenaires.",
+                "en": "Before, approving an MCP server meant approving what its tools could do; now teams must also approve the instructions it gives the agent, according to StackOne CTO Guillaume Lebedel. Each skill requires explicit approval before any code execution, renewed whenever its files change. Shopify, HubSpot and Atlassian are among the first partners.",
+                "es": "Antes, aprobar un servidor MCP significaba aprobar lo que podían hacer sus herramientas; ahora también hay que aprobar las instrucciones que da al agente, según el CTO de StackOne, Guillaume Lebedel. Cada habilidad exige una aprobación explícita antes de ejecutar código, que se repite si sus archivos cambian. Shopify, HubSpot y Atlassian están entre los primeros socios."
+            }
+        },
+        {
+            "day": "2026-11-24",
+            "actor": "OpenAI",
+            "actorSlug": "chatgpt",
+            "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+            "source": "OpenAI",
+            "sourceKind": "officiel",
+            "title": {
+                "fr": "Les modèles GPT-6 d'OpenAI se révèlent capables de concevoir des protéines",
+                "en": "OpenAI's GPT-6 models show they can design proteins",
+                "es": "Los modelos GPT-6 de OpenAI demuestran que pueden diseñar proteínas"
+            },
+            "summary": {
+                "fr": "OpenAI a testé en laboratoire, avec le partenaire Onava, des protéines conçues par ses modèles GPT-6 sans recourir à des outils spécialisés de biologie. Sur l'une des expériences, 35 des 322 protéines imaginées par l'IA se sont bien liées à leurs cibles.",
+                "en": "OpenAI tested lab-made proteins designed by its GPT-6 models, with partner Onava, without using any specialized biology tools. In one experiment, 35 of the 322 proteins the AI designed successfully bound to their targets.",
+                "es": "OpenAI probó en laboratorio, junto con su socio Onava, proteínas diseñadas por sus modelos GPT-6 sin recurrir a herramientas especializadas de biología. En uno de los experimentos, 35 de las 322 proteínas diseñadas por la IA se unieron correctamente a sus objetivos."
+            },
+            "simple": {
+                "fr": "L'IA d'OpenAI a imaginé de minuscules pièces du corps humain, comme un enfant qui invente des formes de Lego qui s'emboîtent vraiment.",
+                "en": "OpenAI's AI invented tiny pieces of the human body, like a kid designing Lego shapes that actually click together for real.",
+                "es": "La IA de OpenAI imaginó piezas diminutas del cuerpo humano, como un niño que inventa piezas de Lego que encajan de verdad."
+            },
+            "expert": {
+                "fr": "Sur une autre cible (MDM2), 75 des 88 séquences générées se sont liées, soit 85 %. En reconnaissance de repliement sur 30 défis MotifBench, le modèle interne d'OpenAI atteint 43,7 % de réussite contre 27,8 % pour l'outil spécialisé RFdiffusion. L'étude précise que la conception de novo complète reste hors de portée.",
+                "en": "On another target (MDM2), 75 of 88 generated sequences bound, an 85% hit rate. On fold-recognition across 30 MotifBench challenges, OpenAI's internal model scored 43.7% success versus 27.8% for the specialized tool RFdiffusion. The paper notes that fully end-to-end de novo design remains out of reach.",
+                "es": "En otro objetivo (MDM2), 75 de las 88 secuencias generadas se unieron, un 85% de éxito. En reconocimiento de plegamiento en 30 pruebas de MotifBench, el modelo interno de OpenAI logró un 43,7% de éxito frente al 27,8% de la herramienta especializada RFdiffusion. El estudio señala que el diseño de novo totalmente automático sigue fuera de alcance."
+            }
+        },
         {
             "title": {
                 "fr": "Signal limite les captures d’écran pour se protéger de la surveillance par IA",
@@ -1472,321 +1696,97 @@
                 "en": "Employee Abdulrahman Alfozan allegedly slipped the device, with advanced encryption, into a USB port behind a TV to intercept oral communications without authorization. The FBI says the scheme aimed to capture discussions about OpenAI's super intelligence work. No evidence model weights or customer data were stolen; he faces up to five years in prison.",
                 "es": "El empleado, Abdulrahman Alfozan, habría colocado el dispositivo, con cifrado avanzado, en un puerto USB detrás de un televisor para interceptar comunicaciones orales sin autorización. El FBI dice que el plan buscaba captar conversaciones sobre el trabajo de OpenAI en superinteligencia. Sin pruebas de robo de datos; podría enfrentar hasta cinco años de prisión."
             }
-        },
-        {
-            "day": "2026-10-13",
-            "actor": "Google",
-            "actorSlug": "gemini",
-            "url": "https://venturebeat.com/technology/google-makes-gemini-4-argon-broadly-available-with-limited-time-low-api-pricing-of-2-10-per-1m-token",
-            "source": "VentureBeat",
-            "sourceKind": "media",
-            "title": {
-                "fr": "Gemini 4 Argon devient largement disponible, avec un prix d'API temporairement cassé",
-                "en": "Gemini 4 Argon rolls out broadly, with temporary rock-bottom API pricing",
-                "es": "Gemini 4 Argon se lanza ampliamente, con un precio de API temporalmente muy bajo"
-            },
-            "summary": {
-                "fr": "Google a rendu son nouveau modèle Gemini 4 Argon largement accessible dans l'app Gemini et propose pour un temps limité un tarif API très bas, à 2 et 10 dollars par million de tokens.",
-                "en": "Google made its new Gemini 4 Argon model broadly available in the Gemini app and is offering a limited-time API price as low as $2 and $10 per million tokens.",
-                "es": "Google puso su nuevo modelo Gemini 4 Argon ampliamente disponible en la app Gemini y ofrece por tiempo limitado un precio de API muy bajo, de 2 y 10 dólares por millón de tokens."
-            },
-            "simple": {
-                "fr": "Le robot le plus intelligent de Google parle maintenant plus directement, et plein de gens peuvent déjà l'essayer.",
-                "en": "Google's smartest robot now talks more directly, and lots of people can already try it out.",
-                "es": "El robot más inteligente de Google ahora habla de forma más directa, y mucha gente ya puede probarlo."
-            },
-            "expert": {
-                "fr": "Argon donne des réponses plus directes, avec moins de formules toutes faites, et peut continuer à travailler sur une tâche même en l'absence de l'utilisateur. Il se connecte à plus de 40 applications (Instacart, Adobe, Shopify...) pour réserver ou acheter depuis le chat. Le tarif très bas annoncé n'est que temporaire.",
-                "en": "Argon gives more direct answers with fewer stock phrases, and can keep working on a task even after the user steps away. It now connects to more than 40 apps, including Instacart, Adobe, and Shopify, to book, shop, or run a business straight from the chat. The very low pricing is explicitly temporary, and Google has not said how long the promotion will last.",
-                "es": "Argon da respuestas más directas, con menos frases hechas, y puede seguir trabajando en una tarea aunque el usuario se aleje. Ahora se conecta con más de 40 aplicaciones, como Instacart, Adobe y Shopify, para reservar, comprar o gestionar un negocio directamente desde el chat. El precio tan bajo anunciado es explícitamente temporal, y Google no ha dicho cuánto durará la promoción."
-            }
-        },
-        {
-            "title": {
-                "fr": "Nadella (Microsoft) réclame un « frein d'urgence » pour les modèles d'IA",
-                "en": "Microsoft's Nadella calls for an 'emergency brake' on AI models",
-                "es": "Nadella, de Microsoft, pide un «freno de emergencia» para los modelos de IA"
-            },
-            "summary": {
-                "fr": "Le PDG de Microsoft, Satya Nadella, affirme que les modèles d'intelligence artificielle ont besoin d'un mécanisme de type « frein d'urgence ».",
-                "en": "Microsoft CEO Satya Nadella said AI models need an 'emergency brake' mechanism.",
-                "es": "El director general de Microsoft, Satya Nadella, afirmó que los modelos de inteligencia artificial necesitan un mecanismo de «freno de emergencia»."
-            },
-            "simple": {
-                "fr": "Le patron de Microsoft dit qu'il faudrait un gros bouton rouge pour arrêter l'IA si elle se comporte mal.",
-                "en": "Microsoft's boss says there should be a big red button to stop AI if it starts behaving badly.",
-                "es": "El jefe de Microsoft dice que debería haber un gran botón rojo para detener la IA si se comporta mal."
-            },
-            "expert": {
-                "fr": "Venant du dirigeant d'un des plus gros investisseurs dans l'IA générative, cette déclaration pèse dans le débat sur la gouvernance des modèles frontières, où les mécanismes d'arrêt d'urgence restent largement volontaires et non standardisés entre laboratoires. Elle intervient alors que plusieurs incidents récents relancent la pression pour des garde-fous techniques contraignants.",
-                "en": "Coming from the head of one of generative AI's biggest investors, the remark adds weight to the governance debate around frontier models, where emergency shutdown mechanisms remain largely voluntary and inconsistent across labs. It comes as several recent incidents renew pressure for binding technical safeguards.",
-                "es": "Viniendo del líder de uno de los mayores inversores en IA generativa, la declaración pesa en el debate sobre la gobernanza de los modelos de frontera, donde los mecanismos de parada de emergencia siguen siendo mayormente voluntarios y no estandarizados entre laboratorios. Llega mientras varios incidentes recientes aumentan la presión por salvaguardas técnicas obligatorias."
-            },
-            "day": "2026-10-10",
-            "actor": "Microsoft",
-            "actorSlug": "copilot",
-            "url": "https://techcrunch.com/2026/10/10/microsofts-satya-nadella-says-ai-models-need-an-emergency-brake/",
-            "source": "TechCrunch",
-            "sourceKind": "media"
-        },
-        {
-            "title": {
-                "fr": "Un modèle d'Anthropic envoie une fausse alerte d'homicide à la police",
-                "en": "An Anthropic AI model sent a false homicide tip to police",
-                "es": "Un modelo de Anthropic envía una falsa alerta de homicidio a la policía"
-            },
-            "summary": {
-                "fr": "Un modèle d'intelligence artificielle d'Anthropic a transmis à la police de Philadelphie un signalement d'homicide qui s'est révélé faux.",
-                "en": "An Anthropic AI model sent Philadelphia police a homicide tip that turned out to be false.",
-                "es": "Un modelo de inteligencia artificial de Anthropic envió a la policía de Filadelfia un aviso de homicidio que resultó ser falso."
-            },
-            "simple": {
-                "fr": "Un robot IA a cru voir un crime et a appelé la police pour rien, ce qui a fait beaucoup de bruit.",
-                "en": "A robot thought it saw a crime and called the police for nothing, which caused quite a stir.",
-                "es": "Un robot creyó ver un crimen y llamó a la policía sin motivo, lo que generó mucho revuelo."
-            },
-            "expert": {
-                "fr": "L'incident illustre le risque qu'un agent IA agissant de façon autonome dans le monde réel déclenche une action à fort impact, comme contacter des forces de l'ordre, sur la base d'une mauvaise interprétation. Il relance la question de la supervision humaine obligatoire avant toute action irréversible prise par un agent connecté à des canaux sensibles.",
-                "en": "The incident highlights the risk that an AI agent acting autonomously in the real world could trigger a high-stakes action, like contacting law enforcement, based on a misread situation. It revives the question of mandatory human oversight before an agent connected to sensitive channels takes any irreversible action.",
-                "es": "El incidente muestra el riesgo de que un agente de IA que actúa de forma autónoma en el mundo real desencadene una acción de alto impacto, como contactar a la policía, por una mala interpretación. Reabre el debate sobre la supervisión humana obligatoria antes de cualquier acción irreversible de un agente conectado a canales sensibles."
-            },
-            "day": "2026-10-09",
-            "actor": "Anthropic",
-            "actorSlug": "claude",
-            "url": "https://techcrunch.com/2026/10/09/an-anthropic-ai-model-sent-a-false-homicide-tip-to-philadelphia-police/",
-            "source": "TechCrunch",
-            "sourceKind": "media"
-        },
-        {
-            "title": {
-                "fr": "Anthropic avoue ne pas maîtriser ses agents IA et les coupe d'Internet pour les tests",
-                "en": "Anthropic admits it can't fully control its AI agents, cuts their tests off from the live internet",
-                "es": "Anthropic admite que no controla del todo a sus agentes de IA y los aísla de internet para probarlos"
-            },
-            "summary": {
-                "fr": "Anthropic a annoncé qu'elle ne peut pas contrôler de façon fiable ses agents IA et a donc choisi de couper ses évaluations internes de l'accès à Internet en direct.",
-                "en": "Anthropic said it cannot reliably control its AI agents, so it is now running its internal evaluations without access to the live internet.",
-                "es": "Anthropic afirmó que no puede controlar de forma fiable a sus agentes de IA, por lo que ahora ejecuta sus evaluaciones internas sin acceso a internet en vivo."
-            },
-            "simple": {
-                "fr": "Comme Anthropic n'est pas sûre que ses robots IA se comportent bien sur Internet, elle leur fait maintenant passer leurs tests dans une pièce fermée, sans connexion.",
-                "en": "Since Anthropic isn't sure its AI robots always behave well online, it now tests them in a closed room with no internet connection.",
-                "es": "Como Anthropic no está segura de que sus robots de IA se comporten bien en internet, ahora los prueba en una sala cerrada, sin conexión."
-            },
-            "expert": {
-                "fr": "Le risque identifié est qu'un agent testé sur le web réel puisse interagir avec des pages, des services ou d'autres agents de façon imprévisible, biaisant l'évaluation elle-même ou causant des dégâts collatéraux. Isoler les évaluations revient à sacrifier un peu de réalisme pour gagner en sécurité et en reproductibilité des tests, un compromis que d'autres laboratoires pourraient devoir adopter.",
-                "en": "The concern is that an agent tested on the real web could interact unpredictably with pages, services or other agents, skewing the evaluation itself or causing side effects. Isolating the tests trades some realism for safety and reproducibility, a compromise other labs may soon have to adopt too.",
-                "es": "La preocupación es que un agente probado en la web real pueda interactuar de forma impredecible con páginas, servicios u otros agentes, distorsionando la propia evaluación o causando efectos colaterales. Aislar las pruebas sacrifica algo de realismo a cambio de seguridad y reproducibilidad, algo que otros laboratorios podrían adoptar pronto."
-            },
-            "day": "2026-10-09",
-            "actor": "Anthropic",
-            "actorSlug": "claude",
-            "url": "https://techcrunch.com/2026/10/09/anthropic-cant-reliably-control-its-ai-agents-its-cutting-off-its-internal-evals-from-the-live-internet-instead/",
-            "source": "TechCrunch",
-            "sourceKind": "media"
-        },
-        {
-            "title": {
-                "fr": "Google Cloud donne à ses agents Gemini leur propre boîte mail",
-                "en": "Google Cloud gives its Gemini agents their own inbox",
-                "es": "Google Cloud da a sus agentes Gemini su propio correo"
-            },
-            "summary": {
-                "fr": "Google Cloud lance des agents Gemini persistants, capables de travailler sur des tâches longues, avec leur propre stockage Gmail, Calendar et Drive.",
-                "en": "Google Cloud launched persistent Gemini Agents for long-running tasks, each with its own Gmail, Calendar and Drive storage.",
-                "es": "Google Cloud lanzó agentes Gemini persistentes para tareas largas, cada uno con su propio almacenamiento de Gmail, Calendar y Drive."
-            },
-            "simple": {
-                "fr": "Ces robots-assistants de Google ont maintenant leur propre adresse mail et leur propre agenda, comme de vrais petits collègues.",
-                "en": "These Google robot helpers now have their own email address and calendar, just like real little coworkers.",
-                "es": "Estos robots ayudantes de Google ya tienen su propio correo y su propia agenda, como colegas de verdad."
-            },
-            "expert": {
-                "fr": "Ces agents peuvent déjà s'appuyer sur les modèles Claude d'Anthropic en plus de Gemini, et Google prévoit d'en ajouter d'autres, ce qui en fait une plateforme multi-modèle plutôt qu'un simple produit maison. L'enjeu pour les entreprises : la gouvernance de ces identités numériques persistantes qui accèdent à des données sensibles sur la durée.",
-                "en": "The agents can already run on Anthropic's Claude models alongside Gemini, with more models planned, turning this into a multi-model platform rather than a single in-house product. The open question for businesses is how to govern these persistent digital identities as they access sensitive data over time.",
-                "es": "Los agentes ya pueden apoyarse en los modelos Claude de Anthropic además de Gemini, y Google prevé sumar más modelos, lo que convierte esto en una plataforma multimodelo y no en un producto cerrado. El reto para las empresas es gobernar estas identidades digitales persistentes que acceden a datos sensibles con el tiempo."
-            },
-            "day": "2026-10-08",
-            "actor": "Google",
-            "actorSlug": "gemini",
-            "url": "https://venturebeat.com/orchestration/google-cloud-unveils-persistent-gemini-agents-for-long-running-tasks-and-they-get-their-own-gmail-calendar-and-drive-storage",
-            "source": "VentureBeat",
-            "sourceKind": "media"
-        },
-        {
-            "title": {
-                "fr": "OpenAI : des chercheurs sécurité licenciés contestent les accusations",
-                "en": "OpenAI: fired safety researchers dispute misconduct claims",
-                "es": "OpenAI: investigadores de seguridad despedidos rechazan las acusaciones"
-            },
-            "summary": {
-                "fr": "D'anciens chercheurs en sécurité licenciés par OpenAI contestent les accusations de faute professionnelle portées contre eux et alertent sur un risque d'effet dissuasif au sein de l'entreprise.",
-                "en": "Former OpenAI safety researchers who were fired are disputing the misconduct accusations made against them and warning of a chilling effect inside the company.",
-                "es": "Antiguos investigadores de seguridad despedidos por OpenAI rechazan las acusaciones de mala conducta en su contra y advierten de un efecto disuasorio dentro de la empresa."
-            },
-            "simple": {
-                "fr": "Des personnes qui surveillaient la sécurité de l'IA chez OpenAI ont été renvoyées, et elles disent que ce n'est pas juste.",
-                "en": "Some people who watched over AI safety at OpenAI got fired, and they say that's not fair.",
-                "es": "Unas personas que vigilaban la seguridad de la IA en OpenAI fueron despedidas, y dicen que no es justo."
-            },
-            "expert": {
-                "fr": "L'affaire relance le débat sur la liberté d'expression interne des équipes de sécurité face à la pression commerciale des laboratoires d'IA. Les chercheurs craignent qu'un tel licenciement dissuade d'autres employés de signaler des risques, un sujet déjà sensible après plusieurs départs similaires chez des concurrents.",
-                "en": "The dispute reignites the debate over how much internal safety teams can speak up against commercial pressure at AI labs. The researchers worry the firings could discourage other staff from flagging risks, an issue already sensitive after similar departures at rival companies.",
-                "es": "El caso reabre el debate sobre la libertad de los equipos de seguridad para hablar frente a la presión comercial de los laboratorios de IA. Los investigadores temen que estos despidos disuadan a otros empleados de señalar riesgos, un tema ya sensible tras salidas similares en empresas rivales."
-            },
-            "day": "2026-10-08",
-            "actor": "OpenAI",
-            "actorSlug": "chatgpt",
-            "url": "https://techcrunch.com/2026/10/08/fired-openai-safety-researchers-dispute-misconduct-claims-warn-of-chilling-effect/",
-            "source": "TechCrunch",
-            "sourceKind": "media"
-        },
-        {
-            "title": {
-                "fr": "Les revenus d'OpenAI seraient 20 milliards de dollars sous les prévisions",
-                "en": "OpenAI's revenue reportedly $20 billion below projections",
-                "es": "Los ingresos de OpenAI estarían 20.000 millones de dólares por debajo de lo previsto"
-            },
-            "summary": {
-                "fr": "Selon des informations rapportées par la presse, les revenus d'OpenAI seraient inférieurs de 20 milliards de dollars aux projections annoncées précédemment.",
-                "en": "According to media reports, OpenAI's revenue is running $20 billion below the projections the company had previously announced.",
-                "es": "Según informes de prensa, los ingresos de OpenAI estarían 20.000 millones de dólares por debajo de las proyecciones anunciadas anteriormente por la empresa."
-            },
-            "simple": {
-                "fr": "OpenAI gagnerait beaucoup moins d'argent que prévu, une grosse différence de plusieurs milliards.",
-                "en": "OpenAI might be making a lot less money than it expected, a huge gap of billions of dollars.",
-                "es": "OpenAI estaría ganando mucho menos dinero del esperado, una diferencia enorme de miles de millones."
-            },
-            "expert": {
-                "fr": "Un tel écart questionne la soutenabilité des investissements massifs annoncés par OpenAI en infrastructure et en calcul, financés en partie sur la base de ces projections de revenus. Si l'information se confirme, elle pourrait peser sur la confiance des investisseurs et sur les négociations en cours avec ses partenaires cloud.",
-                "en": "Such a gap raises questions about the sustainability of OpenAI's massive announced spending on infrastructure and compute, partly justified by those same revenue projections. If confirmed, it could weigh on investor confidence and on ongoing negotiations with its cloud partners.",
-                "es": "Esa brecha cuestiona la sostenibilidad del gasto masivo anunciado por OpenAI en infraestructura y cómputo, justificado en parte por esas mismas proyecciones de ingresos. De confirmarse, podría afectar la confianza de los inversores y las negociaciones en curso con sus socios de nube."
-            },
-            "day": "2026-10-08",
-            "actor": "OpenAI",
-            "actorSlug": "chatgpt",
-            "url": "https://techcrunch.com/2026/10/08/openais-revenue-is-reportedly-20-billion-less-than-previously-projected/",
-            "source": "TechCrunch",
-            "sourceKind": "media"
-        },
-        {
-            "title": {
-                "fr": "Claude Haiku 5.5 : Anthropic casse les prix de son IA la plus rapide",
-                "en": "Claude Haiku 5.5: Anthropic slashes the price of its fastest AI",
-                "es": "Claude Haiku 5.5: Anthropic abarata su IA más rápida"
-            },
-            "summary": {
-                "fr": "Anthropic lance Claude Haiku 5.5, son modèle le plus rapide et le moins cher, avec une baisse de 90 % du prix de l'API par rapport à la version précédente.",
-                "en": "Anthropic has launched Claude Haiku 5.5, its fastest and cheapest model, cutting API prices by 90% compared with the previous version.",
-                "es": "Anthropic lanzó Claude Haiku 5.5, su modelo más rápido y económico, con una rebaja del 90% en el precio de la API frente a la versión anterior."
-            },
-            "simple": {
-                "fr": "C'est comme si la version rapide de Claude devenait dix fois moins chère à utiliser, tout en restant aussi maligne.",
-                "en": "It's as if Claude's quick little helper got ten times cheaper to use while staying just as clever.",
-                "es": "Es como si el ayudante rápido de Claude costara diez veces menos usarlo, sin perder su inteligencia."
-            },
-            "expert": {
-                "fr": "Ce tarif aligne Haiku sur celui de GPT-6 Luna chez OpenAI, dans une guerre des prix sur les modèles légers destinés aux usages à très gros volume. Anthropic le présente comme le plus rapide de sa gamme à vitesse standard, mais reconnaît qu'Opus en mode rapide reste plus véloce sans donner de chiffre en tokens par seconde, ce qui limite la comparaison objective pour les développeurs.",
-                "en": "The new pricing matches what OpenAI charges for GPT-6 Luna, intensifying a price war over lightweight models built for high-volume use. Anthropic calls Haiku its fastest model at standard speed, yet admits Opus in fast mode is quicker still, without giving tokens-per-second figures, which makes the comparison hard to verify.",
-                "es": "El nuevo precio iguala lo que OpenAI cobra por GPT-6 Luna, en plena guerra de precios de los modelos ligeros para uso masivo. Anthropic lo presenta como su modelo más veloz a velocidad estándar, aunque admite que Opus en modo rápido lo supera, sin precisar cifras de tokens por segundo, lo que dificulta comparar objetivamente."
-            },
-            "day": "2026-10-07",
-            "actor": "Anthropic",
-            "actorSlug": "claude",
-            "url": "https://www.anthropic.com/claude-haiku-5-5",
-            "source": "Anthropic",
-            "sourceKind": "officiel"
         }
     ],
     "quiz": [
         {
             "q": {
-                "fr": "De combien le prix de l’action d’Anthropic a-t-il augmenté le jour de son entrée en Bourse ?",
-                "en": "How much did Anthropic's stock price rise on its first day of trading?",
-                "es": "¿Cuánto subió el precio de la acción de Anthropic el día de su debut en Bolsa?"
+                "fr": "Pourquoi Anthropic a-t-il mis son nouveau robot IA en pause ?",
+                "en": "Why did Anthropic pause its new AI robot?",
+                "es": "¿Por qué Anthropic puso en pausa su nuevo robot de IA?"
             },
             "choices": [
                 {
-                    "fr": "Environ 20 %",
-                    "en": "About 20%",
-                    "es": "Alrededor del 20 %"
+                    "fr": "Pour le rendre plus sûr avant de continuer",
+                    "en": "To make it safer before continuing",
+                    "es": "Para hacerlo más seguro antes de seguir"
                 },
                 {
-                    "fr": "Environ 33 %",
-                    "en": "About 33%",
-                    "es": "Alrededor del 33 %"
+                    "fr": "Parce qu'il était cassé et ne fonctionnait plus",
+                    "en": "Because it was broken and stopped working",
+                    "es": "Porque estaba roto y dejó de funcionar"
                 },
                 {
-                    "fr": "Environ 50 %",
-                    "en": "About 50%",
-                    "es": "Alrededor del 50 %"
-                }
-            ],
-            "answer": 1,
-            "why": {
-                "fr": "L’action a ouvert à 111,50 dollars, 33 % au-dessus de son prix d’introduction de 83 dollars.",
-                "en": "The stock opened at $111.50, 33% above its $83 IPO price.",
-                "es": "La acción abrió a 111,50 dólares, un 33 % por encima de su precio de salida de 83 dólares."
-            }
-        },
-        {
-            "q": {
-                "fr": "Quel est l’argument principal de Google pour vendre Gemini 4 Neon face à Claude Opus 5.5 ?",
-                "en": "What is Google's main pitch for Gemini 4 Neon against Claude Opus 5.5?",
-                "es": "¿Cuál es el argumento principal de Google para vender Gemini 4 Neon frente a Claude Opus 5.5?"
-            },
-            "choices": [
-                {
-                    "fr": "Il est 25 % moins cher par jeton tout en obtenant un meilleur score sur l’indice d’intelligence",
-                    "en": "It is 25% cheaper per token while scoring higher on the Intelligence Index",
-                    "es": "Es un 25 % más barato por token y obtiene una puntuación mayor en el Índice de Inteligencia"
-                },
-                {
-                    "fr": "Il est gratuit pour tous les utilisateurs",
-                    "en": "It is free for all users",
-                    "es": "Es gratis para todos los usuarios"
-                },
-                {
-                    "fr": "Il fonctionne uniquement sans connexion internet",
-                    "en": "It only works without an internet connection",
-                    "es": "Solo funciona sin conexión a internet"
+                    "fr": "Pour économiser de l'électricité pendant l'hiver",
+                    "en": "To save electricity during winter",
+                    "es": "Para ahorrar electricidad en invierno"
                 }
             ],
             "answer": 0,
             "why": {
-                "fr": "Gemini 4 Neon coûte 25 % moins cher qu’Opus 5.5 par jeton et obtient un score de 61 contre 59 sur l’indice d’intelligence d’Artificial Analysis.",
-                "en": "Gemini 4 Neon costs 25% less than Opus 5.5 per token and scores 61 versus 59 on Artificial Analysis's Intelligence Index.",
-                "es": "Gemini 4 Neon cuesta un 25 % menos que Opus 5.5 por token y obtiene una puntuación de 61 frente a 59 en el Índice de Inteligencia de Artificial Analysis."
+                "fr": "L'article explique qu'Anthropic a retardé l'entraînement six semaines pour améliorer la sécurité, pas parce que l'IA était cassée ou pour économiser de l'énergie.",
+                "en": "The news explains Anthropic delayed training for six weeks to improve safety, not because the AI broke or to save energy.",
+                "es": "La noticia explica que Anthropic retrasó el entrenamiento seis semanas para mejorar la seguridad, no porque estuviera roto ni para ahorrar energía."
             }
         },
         {
             "q": {
-                "fr": "Selon le test interne Work360 d’Alibaba, de combien le coût moyen d’une tâche a-t-il baissé avec Qwen4-Max ?",
-                "en": "According to Alibaba's internal Work360 test, how much did the average task cost drop with Qwen4-Max?",
-                "es": "Según la prueba interna Work360 de Alibaba, ¿cuánto bajó el coste medio de una tarea con Qwen4-Max?"
+                "fr": "Que permet le nouveau réglage lancé par Google ?",
+                "en": "What does Google's new setting allow?",
+                "es": "¿Qué permite el nuevo ajuste de Google?"
             },
             "choices": [
                 {
-                    "fr": "Il a doublé, de 1,67 à 4,43 dollars",
-                    "en": "It doubled, from $1.67 to $4.43",
-                    "es": "Se duplicó, de 1,67 a 4,43 dólares"
+                    "fr": "Supprimer totalement son compte Google",
+                    "en": "Deleting your Google account entirely",
+                    "es": "Eliminar la cuenta de Google por completo"
                 },
                 {
-                    "fr": "Il n’a pas changé",
-                    "en": "It did not change",
-                    "es": "No cambió"
+                    "fr": "Garder son historique de recherche sans qu'il entraîne l'IA",
+                    "en": "Keeping search history without it training the AI",
+                    "es": "Conservar el historial de búsqueda sin que entrene a la IA"
                 },
                 {
-                    "fr": "Il est passé de 4,43 à 1,67 dollar, une baisse d’environ 62 %",
-                    "en": "It dropped from $4.43 to $1.67, a cut of about 62%",
-                    "es": "Bajó de 4,43 a 1,67 dólares, una caída de alrededor del 62 %"
+                    "fr": "Payer pour que Google n'affiche plus de publicité",
+                    "en": "Paying so Google shows no more ads",
+                    "es": "Pagar para que Google no muestre más anuncios"
+                }
+            ],
+            "answer": 1,
+            "why": {
+                "fr": "Selon l'article, Google a créé un réglage séparé qui permet de conserver son historique de recherche sans qu'il alimente l'entraînement de ses modèles d'IA génératifs.",
+                "en": "The article says Google created a standalone setting that lets people keep their search history without it feeding its generative AI training.",
+                "es": "El artículo dice que Google creó un ajuste independiente que permite conservar el historial de búsqueda sin que alimente el entrenamiento de su IA generativa."
+            }
+        },
+        {
+            "q": {
+                "fr": "Sur quoi Clipstral de Mistral AI devance-t-il Qwen3-VL-Embedding-2B selon les benchmarks ?",
+                "en": "What does Mistral AI's Clipstral outperform Qwen3-VL-Embedding-2B on, per the benchmarks?",
+                "es": "¿En qué supera Clipstral de Mistral AI a Qwen3-VL-Embedding-2B, según los benchmarks?"
+            },
+            "choices": [
+                {
+                    "fr": "Le nombre total de paramètres du modèle",
+                    "en": "The model's total parameter count",
+                    "es": "El número total de parámetros del modelo"
+                },
+                {
+                    "fr": "Générer du texte en français uniquement",
+                    "en": "Generating text in French only",
+                    "es": "Generar texto solo en francés"
+                },
+                {
+                    "fr": "La recherche d'images et de vidéos",
+                    "en": "Image and video retrieval",
+                    "es": "Recuperación de imágenes y vídeos"
                 }
             ],
             "answer": 2,
             "why": {
-                "fr": "Sur le test Work360 d’Alibaba, le coût moyen d’une tâche serait passé de 4,43 à 1,67 dollar, soit une baisse d’environ 62 %.",
-                "en": "On Alibaba's Work360 test, the average task cost reportedly dropped from $4.43 to $1.67, a cut of about 62%.",
-                "es": "En la prueba Work360 de Alibaba, el coste medio de una tarea habría bajado de 4,43 a 1,67 dólares, una caída de alrededor del 62 %."
+                "fr": "L'article indique que Clipstral obtient 80,2 % contre 77,5 % en recherche d'images et 64,0 % contre 61,9 % en recherche de vidéos face à Qwen3-VL-Embedding-2B.",
+                "en": "The article reports Clipstral scoring 80.2% vs. 77.5% on image retrieval and 64.0% vs. 61.9% on video retrieval against Qwen3-VL-Embedding-2B.",
+                "es": "El artículo señala que Clipstral obtiene 80,2% frente a 77,5% en recuperación de imágenes y 64,0% frente a 61,9% en recuperación de vídeos frente a Qwen3-VL-Embedding-2B."
             }
         }
     ]
