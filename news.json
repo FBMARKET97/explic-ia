@@ -24,9 +24,37 @@
                 "es": "Anthropic puso en pausa su nueva IA durante seis semanas, como un alumno que ordena su mesa antes de terminar los deberes con cuidado."
             },
             "expert": {
-                "fr": "Plus de 100 employés ont été réaffectés à l'alignement et à la sécurité. Amodei propose un délai légal de 60 à 90 jours avant qu'un modèle plus puissant n'entraîne son successeur ; en interne, Anthropic ne s'impose que 14 jours. L'évaluateur indépendant METR juge que les progrès de capacité ont presque doublé en un an.",
+                "fr": "Plus de 100 employés ont été réaffectés à l'alignement et à la sécurité. Amodei propose un délai légal de 60 à 90 jours avant qu'un modèle plus puissant n'entraîne son successeur ; en interne, Anthropic ne s'impose que 14 jours. L'évaluateur indépendant METR juge que les progrès de capacité d'Anthropic ont presque doublé en un an.",
                 "en": "More than 100 staff were shifted to alignment and security work. Amodei proposes a legal 60-to-90-day wait before a more powerful model trains its successor, yet Anthropic's own internal rule is just 14 days. Independent evaluator METR found Anthropic's capability progress nearly doubled over the past year.",
                 "es": "Más de 100 empleados fueron reasignados a alineación y seguridad. Amodei propone una espera legal de 60 a 90 días antes de que un modelo más potente entrene a su sucesor, pero la propia regla interna de Anthropic es de solo 14 días. El evaluador independiente METR calcula que su progreso en capacidades casi se duplicó en un año."
+            }
+        },
+        {
+            "day": "2026-11-30",
+            "actor": "Mistral AI",
+            "actorSlug": "mistral",
+            "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+            "source": "Mistral AI",
+            "sourceKind": "officiel",
+            "title": {
+                "fr": "Mistral AI dévoile Clipstral, un petit modèle capable de comprendre texte, image et vidéo",
+                "en": "Mistral AI unveils Clipstral, a small model that understands text, images and video",
+                "es": "Mistral AI presenta Clipstral, un modelo pequeño que entiende texto, imágenes y vídeo"
+            },
+            "summary": {
+                "fr": "Mistral AI a lancé Clipstral, un modèle ouvert de 1,2 milliard de paramètres qui place images, vidéos et textes en plusieurs langues dans le même espace numérique pour les comparer entre eux. Ses poids sont disponibles gratuitement sous licence Apache 2.0.",
+                "en": "Mistral AI has launched Clipstral, an open 1.2-billion-parameter model that places images, videos and multilingual text into the same digital space so they can be compared with each other. Its weights are freely available under the Apache 2.0 license.",
+                "es": "Mistral AI ha lanzado Clipstral, un modelo abierto de 1200 millones de parámetros que coloca imágenes, vídeos y texto en varios idiomas en el mismo espacio digital para poder compararlos entre sí. Sus pesos están disponibles gratis bajo licencia Apache 2.0."
+            },
+            "simple": {
+                "fr": "Mistral a créé une IA qui range images, vidéos et mots dans le même tiroir, comme un grand classeur qui trie tout par famille.",
+                "en": "Mistral built an AI that files pictures, videos and words into the same drawer, like a big cabinet that sorts everything by type.",
+                "es": "Mistral creó una IA que guarda fotos, vídeos y palabras en el mismo cajón, como un armario grande que ordena todo por familias."
+            },
+            "expert": {
+                "fr": "Clipstral tourne sur un seul GPU Nvidia H100 ou H200 et dépasse Qwen3-VL-Embedding-2B sur la recherche d'images (80,2 % contre 77,5 %) et de vidéos (64,0 % contre 61,9 %). En recherche multilingue sur 36 langues, il devance tous les modèles jusqu'à 4 milliards de paramètres.",
+                "en": "Clipstral runs on a single Nvidia H100 or H200 GPU and beats Qwen3-VL-Embedding-2B on image retrieval (80.2% vs. 77.5%) and video retrieval (64.0% vs. 61.9%). On multilingual retrieval across 36 languages, it leads every model of up to 4 billion parameters.",
+                "es": "Clipstral funciona en una sola GPU Nvidia H100 o H200 y supera a Qwen3-VL-Embedding-2B en recuperación de imágenes (80,2% frente a 77,5%) y de vídeos (64,0% frente a 61,9%). En recuperación multilingüe en 36 idiomas, supera a todos los modelos de hasta 4000 millones de parámetros."
             }
         },
         {
@@ -83,34 +111,6 @@
                 "fr": "Quick Docs entrera en préversion en décembre, Quick Sheets et Quick Slides suivront en janvier 2027. AWS avait déjà tenté une offre bureautique avec WorkDocs, arrêtée faute de succès. OpenAI a lancé Space et Pages dans ChatGPT en septembre, et Anthropic propose déjà Docs et Slides dans Claude.",
                 "en": "Quick Docs enters preview in December, with Quick Sheets and Quick Slides following in January 2027. AWS previously tried office software with WorkDocs, which was shut down for lack of traction. OpenAI introduced Space and Pages in ChatGPT in September, and Anthropic already offers Docs and Slides inside Claude.",
                 "es": "Quick Docs entrará en vista previa en diciembre, y Quick Sheets y Quick Slides llegarán en enero de 2027. AWS ya había probado software de ofimática con WorkDocs, cancelado por falta de éxito. OpenAI introdujo Space y Pages en ChatGPT en septiembre, y Anthropic ya ofrece Docs y Slides dentro de Claude."
-            }
-        },
-        {
-            "day": "2026-11-30",
-            "actor": "Mistral AI",
-            "actorSlug": "mistral",
-            "url": "https://mistral.ai/news/mistral-multimodal-embed/",
-            "source": "Mistral AI",
-            "sourceKind": "officiel",
-            "title": {
-                "fr": "Mistral AI dévoile Clipstral, un petit modèle capable de comprendre texte, image et vidéo",
-                "en": "Mistral AI unveils Clipstral, a small model that understands text, images and video",
-                "es": "Mistral AI presenta Clipstral, un modelo pequeño que entiende texto, imágenes y vídeo"
-            },
-            "summary": {
-                "fr": "Mistral AI a lancé Clipstral, un modèle ouvert de 1,2 milliard de paramètres qui place images, vidéos et textes en plusieurs langues dans le même espace numérique pour les comparer entre eux. Ses poids sont disponibles gratuitement sous licence Apache 2.0.",
-                "en": "Mistral AI has launched Clipstral, an open 1.2-billion-parameter model that places images, videos and multilingual text into the same digital space so they can be compared with each other. Its weights are freely available under the Apache 2.0 license.",
-                "es": "Mistral AI ha lanzado Clipstral, un modelo abierto de 1200 millones de parámetros que coloca imágenes, vídeos y texto en varios idiomas en el mismo espacio digital para poder compararlos entre sí. Sus pesos están disponibles gratis bajo licencia Apache 2.0."
-            },
-            "simple": {
-                "fr": "Mistral a créé une IA qui range images, vidéos et mots dans le même tiroir, comme un grand classeur qui trie tout par famille.",
-                "en": "Mistral built an AI that files pictures, videos and words into the same drawer, like a big cabinet that sorts everything by type.",
-                "es": "Mistral creó una IA que guarda fotos, vídeos y palabras en el mismo cajón, como un armario grande que ordena todo por familias."
-            },
-            "expert": {
-                "fr": "Clipstral tourne sur un seul GPU Nvidia H100 ou H200 et dépasse Qwen3-VL-Embedding-2B sur la recherche d'images (80,2 % contre 77,5 %) et de vidéos (64,0 % contre 61,9 %). En recherche multilingue sur 36 langues, il devance tous les modèles de moins de 4 milliards de paramètres.",
-                "en": "Clipstral runs on a single Nvidia H100 or H200 GPU and beats Qwen3-VL-Embedding-2B on image retrieval (80.2% vs. 77.5%) and video retrieval (64.0% vs. 61.9%). On multilingual retrieval across 36 languages, it leads every model under 4 billion parameters.",
-                "es": "Clipstral funciona en una sola GPU Nvidia H100 o H200 y supera a Qwen3-VL-Embedding-2B en recuperación de imágenes (80,2% frente a 77,5%) y de vídeos (64,0% frente a 61,9%). En recuperación multilingüe en 36 idiomas, supera a todos los modelos de menos de 4000 millones de parámetros."
             }
         },
         {
@@ -210,9 +210,9 @@
                 "es": "Los modelos GPT-6 de OpenAI demuestran que pueden diseñar proteínas"
             },
             "summary": {
-                "fr": "OpenAI a testé en laboratoire, avec le partenaire Onava, des protéines conçues par ses modèles GPT-6 sans recourir à des outils spécialisés de biologie. Sur l'une des expériences, 35 des 322 protéines imaginées par l'IA se sont bien liées à leurs cibles.",
-                "en": "OpenAI tested lab-made proteins designed by its GPT-6 models, with partner Onava, without using any specialized biology tools. In one experiment, 35 of the 322 proteins the AI designed successfully bound to their targets.",
-                "es": "OpenAI probó en laboratorio, junto con su socio Onava, proteínas diseñadas por sus modelos GPT-6 sin recurrir a herramientas especializadas de biología. En uno de los experimentos, 35 de las 322 proteínas diseñadas por la IA se unieron correctamente a sus objetivos."
+                "fr": "OpenAI a testé en laboratoire, avec le partenaire Onava, des protéines dont ses modèles GPT-6 ont dessiné la structure en 3D sans modèle spécialisé de biologie ; les séquences et le tri des candidats s'appuient, eux, sur des outils spécialisés. Sur l'une des expériences, 35 des 322 protéines imaginées par l'IA se sont bien liées à leurs cibles.",
+                "en": "With partner Onava, OpenAI lab-tested proteins whose 3D structures were designed by its GPT-6 models without specialized biology models; the sequences and the candidate filtering still relied on specialized tools. In one experiment, 35 of the 322 proteins the AI designed successfully bound to their targets.",
+                "es": "OpenAI probó en laboratorio, junto con su socio Onava, proteínas cuya estructura 3D diseñaron sus modelos GPT-6 sin modelos especializados de biología; las secuencias y el filtrado de candidatas sí se apoyaron en herramientas especializadas. En uno de los experimentos, 35 de las 322 proteínas diseñadas por la IA se unieron correctamente a sus objetivos."
             },
             "simple": {
                 "fr": "L'IA d'OpenAI a imaginé de minuscules pièces du corps humain, comme un enfant qui invente des formes de Lego qui s'emboîtent vraiment.",
@@ -220,9 +220,9 @@
                 "es": "La IA de OpenAI imaginó piezas diminutas del cuerpo humano, como un niño que inventa piezas de Lego que encajan de verdad."
             },
             "expert": {
-                "fr": "Sur une autre cible (MDM2), 75 des 88 séquences générées se sont liées, soit 85 %. En reconnaissance de repliement sur 30 défis MotifBench, le modèle interne d'OpenAI atteint 43,7 % de réussite contre 27,8 % pour l'outil spécialisé RFdiffusion. L'étude précise que la conception de novo complète reste hors de portée.",
-                "en": "On another target (MDM2), 75 of 88 generated sequences bound, an 85% hit rate. On fold-recognition across 30 MotifBench challenges, OpenAI's internal model scored 43.7% success versus 27.8% for the specialized tool RFdiffusion. The paper notes that fully end-to-end de novo design remains out of reach.",
-                "es": "En otro objetivo (MDM2), 75 de las 88 secuencias generadas se unieron, un 85% de éxito. En reconocimiento de plegamiento en 30 pruebas de MotifBench, el modelo interno de OpenAI logró un 43,7% de éxito frente al 27,8% de la herramienta especializada RFdiffusion. El estudio señala que el diseño de novo totalmente automático sigue fuera de alcance."
+                "fr": "Sur une autre cible (MDM2), 75 des 88 séquences générées se sont liées, soit 85 %. Sur les 30 défis MotifBench (construire une protéine autour d'un motif imposé), le modèle interne d'OpenAI atteint 43,7 % de réussite contre 27,8 % pour l'outil spécialisé RFdiffusion. L'étude précise que la conception de novo complète reste hors de portée.",
+                "en": "On another target (MDM2), 75 of 88 generated sequences bound, an 85% hit rate. Across 30 MotifBench motif-scaffolding challenges, OpenAI's internal model scored 43.7% success versus 27.8% for the specialized tool RFdiffusion. The paper notes that fully end-to-end de novo design remains out of reach.",
+                "es": "En otro objetivo (MDM2), 75 de las 88 secuencias generadas se unieron, un 85% de éxito. En las 30 pruebas de MotifBench (construir una proteína en torno a un motivo impuesto), el modelo interno de OpenAI logró un 43,7% de éxito frente al 27,8% de la herramienta especializada RFdiffusion. El estudio señala que el diseño de novo totalmente automático sigue fuera de alcance."
             }
         },
         {
@@ -372,9 +372,9 @@
                 "es": "GPT-6.2 Astra de OpenAI recibe una ola de críticas de los usuarios avanzados"
             },
             "summary": {
-                "fr": "OpenAI a lancé le 17 novembre ses nouveaux modèles GPT-6.2 Astra et Sol, mais plusieurs utilisateurs expérimentés les ont jugés décevants, l’un d’eux qualifiant Astra de modèle « pratiquement inutilisable ».",
-                "en": "OpenAI launched its new GPT-6.2 Astra and Sol models on November 17, but several experienced users called them disappointing, with one describing Astra as 'essentially unusable.'",
-                "es": "OpenAI lanzó el 17 de noviembre sus nuevos modelos GPT-6.2 Astra y Sol, pero varios usuarios experimentados los calificaron de decepcionantes, y uno describió Astra como 'prácticamente inutilizable'."
+                "fr": "OpenAI a lancé le 17 novembre ses nouveaux modèles GPT-6.2 Astra et Sol, mais plusieurs utilisateurs expérimentés les ont jugés décevants, l’un d’eux qualifiant les deux modèles de « pratiquement inutilisables ».",
+                "en": "OpenAI launched its new GPT-6.2 Astra and Sol models on November 17, but several experienced users called them disappointing, with one describing both as 'essentially unusable.'",
+                "es": "OpenAI lanzó el 17 de noviembre sus nuevos modelos GPT-6.2 Astra y Sol, pero varios usuarios experimentados los calificaron de decepcionantes, y uno describió ambos como 'prácticamente inutilizables'."
             },
             "simple": {
                 "fr": "ChatGPT a une nouvelle version, mais des testeurs disent qu’elle marche moins bien, comme un jouet neuf avec un bouton cassé.",
