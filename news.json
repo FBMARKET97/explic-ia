@@ -1,6 +1,262 @@
 {
-    "updated": "2026-11-30",
+    "updated": "2026-12-07",
     "items": [
+        {
+            "day": "2026-12-07",
+            "actor": "Meta",
+            "actorSlug": "meta-ai",
+            "url": "https://www.journaldugeek.com/2026/12/07/muse-lagent-ia-de-meta-arrive-en-france-et-il-peut-utiliser-votre-carte-bancaire-a-votre-place/",
+            "source": "Journal du Geek",
+            "sourceKind": "media",
+            "title": {
+                "fr": "L'agent IA Muse de Meta arrive en France et peut payer vos achats à votre place",
+                "en": "Meta's AI agent Muse arrives in France and can pay for your purchases",
+                "es": "El agente de IA Muse de Meta llega a Francia y puede pagar tus compras"
+            },
+            "summary": {
+                "fr": "Muse, l'agent IA de Meta capable de lire des e-mails, remplir des formulaires et faire des achats depuis sa propre machine virtuelle dans le cloud, est devenu disponible en France le 7 décembre pour les adultes, gratuitement avec des limites hebdomadaires, sur iOS, Android, muse.ai et WhatsApp. Lors d'un achat, il paie via Link, le portefeuille de Stripe, qui génère une carte à usage unique valable pour un seul marchand et un seul montant.",
+                "en": "Muse, Meta's AI agent that can read emails, fill out forms and make purchases from its own cloud-based virtual machine, became available in France on December 7 for adults, free with weekly limits, on iOS, Android, muse.ai and WhatsApp. At checkout, it pays through Link, Stripe's wallet, which issues a single-use card tied to one merchant and one amount.",
+                "es": "Muse, el agente de IA de Meta capaz de leer correos, rellenar formularios y hacer compras desde su propia máquina virtual en la nube, llegó a Francia el 7 de diciembre para adultos, de forma gratuita con límites semanales, en iOS, Android, muse.ai y WhatsApp. Al pagar, utiliza Link, el monedero de Stripe, que genera una tarjeta de un solo uso válida para un único comercio y un único importe."
+            },
+            "simple": {
+                "fr": "Le robot de Meta peut maintenant faire les courses en France et payer avec une carte spéciale à usage unique, comme un jeton qu'on n'utilise qu'une fois.",
+                "en": "Meta's robot helper can now shop in France and pay with a special one-time card, like a token you can only use once.",
+                "es": "El robot de Meta ya puede comprar en Francia y pagar con una tarjeta especial de un solo uso, como una ficha que se usa una vez."
+            },
+            "expert": {
+                "fr": "Dix enseignes françaises participent, dont Carrefour, Fnac, Darty et leboncoin, mais pas Amazon, qui bloque Muse aux États-Unis depuis le 20 septembre. Meta assure que les conversations ne servent pas à la publicité et que les e-mails ou messages privés ne nourrissent pas l'entraînement de ses modèles. Les identifiants de connexion restent dans un coffre sécurisé que l'agent utilise sans les lire.",
+                "en": "Ten French retailers take part, including Carrefour, Fnac, Darty and leboncoin, but not Amazon, which has blocked Muse in the US since September 20. Meta says conversations are not used for advertising and that emails or private messages do not feed its model training. Login credentials stay in a secure vault that the agent uses without reading them.",
+                "es": "Participan diez comercios franceses, entre ellos Carrefour, Fnac, Darty y leboncoin, pero no Amazon, que bloquea Muse en Estados Unidos desde el 20 de septiembre. Meta asegura que las conversaciones no se usan para publicidad y que los correos o mensajes privados no alimentan el entrenamiento de sus modelos. Las credenciales de acceso se guardan en una caja fuerte segura que el agente usa sin leerlas."
+            }
+        },
+        {
+            "day": "2026-12-07",
+            "actor": "Cohere",
+            "actorSlug": "monde",
+            "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+            "source": "TechCrunch",
+            "sourceKind": "media",
+            "title": {
+                "fr": "Cohere met à jour son modèle de transcription et lance une version « nano » pour appareils grand public",
+                "en": "Cohere updates its transcription model and launches a 'nano' version for consumer devices",
+                "es": "Cohere actualiza su modelo de transcripción y lanza una versión 'nano' para dispositivos de consumo"
+            },
+            "summary": {
+                "fr": "Cohere a lancé le 7 décembre Transcribe 2, un modèle de transcription de 2 milliards de paramètres doté d'horodatage au niveau du mot, de détection automatique de la langue et de deux modes, verbatim et clean, ainsi qu'une nouvelle version Nano de 450 millions de paramètres conçue pour fonctionner sur des appareils grand public.",
+                "en": "Cohere launched Transcribe 2 on December 7, a 2-billion-parameter transcription model with word-level timestamps, automatic language detection and two modes, verbatim and clean, alongside a new 450-million-parameter Nano version built to run on consumer devices.",
+                "es": "Cohere lanzó el 7 de diciembre Transcribe 2, un modelo de transcripción de 2000 millones de parámetros con marcas de tiempo por palabra, detección automática de idioma y dos modos, verbatim y clean, junto a una nueva versión Nano de 450 millones de parámetros pensada para funcionar en dispositivos de consumo."
+            },
+            "simple": {
+                "fr": "Avant, transcrire une voix en texte demandait un gros ordinateur ; maintenant, une petite version peut le faire sur ton téléphone.",
+                "en": "Before, turning speech into text needed a big computer; now a small version can do it on your phone.",
+                "es": "Antes, convertir la voz en texto necesitaba un ordenador grande; ahora, una versión pequeña puede hacerlo en tu teléfono."
+            },
+            "expert": {
+                "fr": "Cohere affirme que Transcribe 2 est le modèle open source le mieux classé du classement OpenASR de Hugging Face et qu'il devance le modèle propriétaire ElevenLabs Scribe v3, sans fournir de score public. Son premier modèle de transcription datait de mars 2026, avec 14 langues, suivi d'une version arabe en juillet.",
+                "en": "Cohere says Transcribe 2 is the top-ranked open-source model on Hugging Face's OpenASR leaderboard and that it beats the proprietary ElevenLabs Scribe v3, without giving a public score. Its first transcription model dated back to March 2026, supporting 14 languages, followed by an Arabic version in July.",
+                "es": "Cohere afirma que Transcribe 2 es el modelo de código abierto mejor clasificado en la tabla OpenASR de Hugging Face y que supera al modelo propietario ElevenLabs Scribe v3, sin dar una puntuación pública. Su primer modelo de transcripción data de marzo de 2026, con 14 idiomas, seguido de una versión en árabe en julio."
+            }
+        },
+        {
+            "day": "2026-12-05",
+            "actor": "Anthropic",
+            "actorSlug": "claude",
+            "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+            "source": "Anthropic",
+            "sourceKind": "officiel",
+            "title": {
+                "fr": "Anthropic et OpenAI disent avoir repéré une faiblesse dans les fondations du chiffrement d'Internet",
+                "en": "Anthropic and OpenAI say they found a weakness in the math behind internet encryption",
+                "es": "Anthropic y OpenAI dicen haber hallado una debilidad en los cimientos del cifrado de internet"
+            },
+            "summary": {
+                "fr": "Des chercheurs d'Anthropic et d'OpenAI ont découvert séparément, en testant des modèles non publiés, des faiblesses dans les fondements mathématiques d'une partie de la cryptographie qui protège Internet. Les deux entreprises jugent que cette découverte ne représente pas une menace immédiate pour le public et n'affecte pas les standards post-quantiques du NIST.",
+                "en": "Researchers at Anthropic and OpenAI separately found weaknesses in the mathematical foundations of some of the cryptography that protects the internet while testing unreleased models. Both companies say the finding poses no immediate threat to the public and does not affect NIST's post-quantum standards.",
+                "es": "Investigadores de Anthropic y OpenAI hallaron por separado, al probar modelos no publicados, debilidades en los cimientos matemáticos de parte de la criptografía que protege internet. Ambas empresas afirman que el hallazgo no supone una amenaza inmediata para el público y no afecta a los estándares poscuánticos del NIST."
+            },
+            "simple": {
+                "fr": "Les IA d'Anthropic et d'OpenAI ont trouvé un petit trou caché dans le code secret qui protège Internet, mais il n'est pas dangereux pour l'instant.",
+                "en": "Anthropic and OpenAI's AI found a tiny hidden flaw in the secret code that protects the internet, but it isn't dangerous right now.",
+                "es": "Las IA de Anthropic y OpenAI encontraron un pequeño fallo escondido en el código secreto que protege internet, pero no es peligroso por ahora."
+            },
+            "expert": {
+                "fr": "L'alerte suit une annonce de la NSA le 2 décembre. Les deux entreprises avancent leur migration interne vers la cryptographie post-quantique au premier semestre 2027 et restreignent l'accès aux résultats. La cryptographe Shafi Goldwasser, lauréate du prix Turing, juge que ralentir la recherche légitime n'empêcherait pas des adversaires de faire les mêmes découvertes.",
+                "en": "The warning follows an NSA announcement on December 2. Both companies are moving up their internal migration to post-quantum cryptography to the first half of 2027 and restricting access to the findings. Turing Award-winning cryptographer Shafi Goldwasser argues that slowing legitimate research would not stop adversaries from making the same discoveries.",
+                "es": "La alerta sigue a un anuncio de la NSA del 2 de diciembre. Ambas empresas adelantan su migración interna a la criptografía poscuántica al primer semestre de 2027 y restringen el acceso a los resultados. La criptógrafa Shafi Goldwasser, premio Turing, opina que frenar la investigación legítima no impediría que otros hicieran los mismos hallazgos."
+            }
+        },
+        {
+            "day": "2026-12-04",
+            "actor": "Alibaba",
+            "actorSlug": "qwen",
+            "url": "https://huggingface.co/blog/qwen4",
+            "source": "Hugging Face",
+            "sourceKind": "officiel",
+            "title": {
+                "fr": "Alibaba lance Qwen4, un modèle qui tient sur un ordinateur portable ordinaire",
+                "en": "Alibaba launches Qwen4, a model that runs on an ordinary laptop",
+                "es": "Alibaba lanza Qwen4, un modelo que funciona en un portátil normal"
+            },
+            "summary": {
+                "fr": "L'équipe Qwen d'Alibaba a publié le 4 décembre Qwen4-35B-A3B, un modèle ouvert multimodal d'environ 35 milliards de paramètres, dont 3,8 milliards actifs par jeton, sous licence Apache 2.0. Conçu pour fonctionner directement sur l'appareil, y compris un ordinateur portable ordinaire, il traite texte, image et vidéo avec une fenêtre de contexte d'un million de jetons.",
+                "en": "Alibaba's Qwen team released Qwen4-35B-A3B on December 4, an open multimodal model with about 35 billion parameters, 3.8 billion of them active per token, under the Apache 2.0 license. Built to run directly on-device, including an ordinary laptop, it handles text, image and video input with a one-million-token context window.",
+                "es": "El equipo Qwen de Alibaba publicó el 4 de diciembre Qwen4-35B-A3B, un modelo abierto multimodal de unos 35 000 millones de parámetros, de los que 3800 millones están activos por token, con licencia Apache 2.0. Pensado para funcionar directamente en el dispositivo, incluso en un portátil normal, procesa texto, imagen y vídeo con una ventana de contexto de un millón de tokens."
+            },
+            "simple": {
+                "fr": "Ce robot comprend les mots, les photos et les vidéos, et il est assez léger pour vivre directement dans ton ordinateur.",
+                "en": "This robot helper understands words, pictures and videos, and it's light enough to live right inside your computer.",
+                "es": "Este robot ayudante entiende palabras, fotos y vídeos, y es tan ligero que puede vivir dentro de tu propio ordenador."
+            },
+            "expert": {
+                "fr": "Le modèle active 8 des 256 experts routés à chaque jeton, plus un expert partagé, pour un total d'environ 57 milliards de paramètres. Il est disponible dès le jour de sortie sur transformers, llama.cpp, vLLM, SGLang et MLX, ainsi que sur AWS SageMaker et Google Vertex AI. Alibaba le présente comme comparable à son précédent Qwen3.8-Flash-Next, sans benchmark chiffré indépendant.",
+                "en": "The model activates 8 of its 256 routed experts per token, plus one shared expert, for about 57 billion parameters in total. It ships day-zero on transformers, llama.cpp, vLLM, SGLang and MLX, as well as AWS SageMaker and Google Vertex AI. Alibaba presents it as comparable to its earlier Qwen3.8-Flash-Next, without an independent benchmark score.",
+                "es": "El modelo activa 8 de sus 256 expertos enrutados por token, más un experto compartido, hasta unos 57 000 millones de parámetros en total. Está disponible desde el día de lanzamiento en transformers, llama.cpp, vLLM, SGLang y MLX, además de AWS SageMaker y Google Vertex AI. Alibaba lo presenta como comparable a su anterior Qwen3.8-Flash-Next, sin una puntuación de referencia independiente."
+            }
+        },
+        {
+            "day": "2026-12-03",
+            "actor": "MiniMax",
+            "actorSlug": "chine",
+            "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
+            "source": "VentureBeat",
+            "sourceKind": "media",
+            "title": {
+                "fr": "MiniMax dévoile M4, un modèle chinois pensé pour tourner sans puces Nvidia",
+                "en": "MiniMax unveils M4, a Chinese model designed to run without Nvidia chips",
+                "es": "MiniMax presenta M4, un modelo chino pensado para funcionar sin chips de Nvidia"
+            },
+            "summary": {
+                "fr": "MiniMax, entreprise basée à Shanghai, a présenté le 3 décembre M4, un modèle à mélange d'experts de 2,74 billions de paramètres au total, dont environ 66 milliards actifs par jeton. Son architecture mémoire MSA2 et MFlashKV lui permet de tourner efficacement sur des puces non-Nvidia, comme l'Ascend 950DT de Huawei, où il atteint 1 589 jetons par seconde et par puce.",
+                "en": "Shanghai-based MiniMax unveiled M4 on December 3, a mixture-of-experts model with 2.74 trillion total parameters, about 66 billion of them active per token. Its MSA2 and MFlashKV memory architecture lets it run efficiently on non-Nvidia chips, such as Huawei's Ascend 950DT, where it reaches 1,589 tokens per second per chip.",
+                "es": "MiniMax, con sede en Shanghái, presentó el 3 de diciembre M4, un modelo de mezcla de expertos con 2,74 billones de parámetros en total, de los que unos 66 000 millones están activos por token. Su arquitectura de memoria MSA2 y MFlashKV le permite funcionar de forma eficiente en chips que no son de Nvidia, como el Ascend 950DT de Huawei, donde alcanza 1589 tokens por segundo y chip."
+            },
+            "simple": {
+                "fr": "Ce cerveau artificiel chinois est fait pour marcher même sans les puces américaines les plus demandées.",
+                "en": "This Chinese AI brain is built to keep working even without the most sought-after American chips.",
+                "es": "Este cerebro artificial chino está hecho para seguir funcionando incluso sin los chips estadounidenses más buscados."
+            },
+            "expert": {
+                "fr": "Sur l'API, M4 coûte 0,80 dollar en entrée et 3,10 en sortie par million de jetons, soit 6,5 fois moins cher que Claude Opus 5.5 selon MiniMax. L'entreprise affirme le classer premier parmi les modèles ouverts sur 27 des 30 évaluations de son rapport, devant DeepSeek, Moonshot AI et Zhipu AI, mais ses poids ne sont pas encore publics.",
+                "en": "On the API, M4 costs $0.80 for input and $3.10 for output per million tokens, 6.5 times cheaper than Claude Opus 5.5, MiniMax says. The company claims the top spot among open-weight models on 27 of its 30 report evaluations, ahead of DeepSeek, Moonshot AI and Zhipu AI, though its weights are not yet public.",
+                "es": "En la API, M4 cuesta 0,80 dólares de entrada y 3,10 de salida por millón de tokens, 6,5 veces más barato que Claude Opus 5.5, según MiniMax. La empresa afirma liderar entre los modelos abiertos en 27 de las 30 evaluaciones de su informe, por delante de DeepSeek, Moonshot AI y Zhipu AI, aunque sus pesos aún no son públicos."
+            }
+        },
+        {
+            "day": "2026-12-02",
+            "actor": "Google",
+            "actorSlug": "gemini",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+            "source": "Google",
+            "sourceKind": "officiel",
+            "title": {
+                "fr": "Google lance Gemini 4 Live, trois fois plus rapide pour parler avec son IA",
+                "en": "Google launches Gemini 4 Live, three times faster for talking to its AI",
+                "es": "Google lanza Gemini 4 Live, tres veces más rápido para hablar con su IA"
+            },
+            "summary": {
+                "fr": "Google a présenté le 2 décembre Gemini 4 Live et Gemini 4 Live Translate, deux modèles vocaux qui succèdent à Gemini 3.8 Live. Le délai avant la première réponse audio tombe à 0,39 seconde, plus de trois fois plus vite qu'avant, et la traduction en direct passe sous les deux secondes dans plus de 70 langues.",
+                "en": "Google introduced Gemini 4 Live and Gemini 4 Live Translate on December 2, replacing Gemini 3.8 Live. The time to first audio response drops to 0.39 seconds, more than three times faster than before, and live translation latency falls below two seconds across more than 70 languages.",
+                "es": "Google presentó el 2 de diciembre Gemini 4 Live y Gemini 4 Live Translate, que sustituyen a Gemini 3.8 Live. El tiempo hasta la primera respuesta de audio baja a 0,39 segundos, más de tres veces más rápido que antes, y la traducción en directo cae por debajo de los dos segundos en más de 70 idiomas."
+            },
+            "simple": {
+                "fr": "Avant, l'assistant vocal de Google mettait plus d'une seconde à répondre ; maintenant, il répond presque tout de suite.",
+                "en": "Before, Google's voice helper took over a second to answer; now it replies almost right away.",
+                "es": "Antes, el ayudante de voz de Google tardaba más de un segundo en responder; ahora contesta casi al instante."
+            },
+            "expert": {
+                "fr": "Sur le test Tau Voice v2, Gemini 4 Live passe de 65,1 % à 79,6 %. Chaque flux audio porte désormais un filigrane SynthID invisible, et plus de 2 000 voix prédéfinies sont proposées aux développeurs. Les lunettes intelligentes compatibles seront mises en vente le 10 décembre.",
+                "en": "On the Tau Voice v2 test, Gemini 4 Live rises from 65.1% to 79.6%. Every audio stream now carries an invisible SynthID watermark, and developers get access to more than 2,000 preset voices. Compatible smart glasses go on sale December 10.",
+                "es": "En la prueba Tau Voice v2, Gemini 4 Live pasa del 65,1% al 79,6%. Cada flujo de audio lleva ahora una marca de agua SynthID invisible, y los desarrolladores disponen de más de 2000 voces predefinidas. Las gafas inteligentes compatibles saldrán a la venta el 10 de diciembre."
+            }
+        },
+        {
+            "day": "2026-12-02",
+            "actor": {
+                "fr": "Europe",
+                "en": "Europe",
+                "es": "Europa"
+            },
+            "actorSlug": "europe",
+            "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+            "source": "Commission européenne",
+            "sourceKind": "officiel",
+            "title": {
+                "fr": "L'interdiction européenne des applications de « nudification » par IA entre en vigueur",
+                "en": "The EU's ban on AI 'nudification' apps takes effect",
+                "es": "La prohibición europea de las aplicaciones de 'desnudificación' por IA entra en vigor"
+            },
+            "summary": {
+                "fr": "Depuis le 2 décembre, l'AI Act interdit de mettre sur le marché, de mettre en service ou d'utiliser dans l'UE des systèmes d'IA qui génèrent des contenus sexuellement explicites ou intimes non consentis, dont les applications de « nudification » et les contenus d'abus sexuels sur mineurs. En parallèle, la Commission européenne s'appuie sur le DSA pour demander à Google Play, à l'Apple App Store, à Google Search et à Meta comment ils bloquent ces applications illégales.",
+                "en": "As of December 2, the AI Act bans placing on the market, putting into service or using AI systems in the EU that generate non-consensual sexually explicit or intimate content, including 'nudification' apps and child sexual abuse material. The European Commission is also using the DSA to ask Google Play, the Apple App Store, Google Search and Meta how they are blocking these illegal apps.",
+                "es": "Desde el 2 de diciembre, la Ley de IA prohíbe comercializar, poner en servicio o utilizar en la UE sistemas de IA que generen contenido sexual explícito o íntimo sin consentimiento, incluidas las aplicaciones de 'desnudificación' y el material de abuso sexual infantil. En paralelo, la Comisión Europea recurre a la Ley de Servicios Digitales para preguntar a Google Play, Apple App Store, Google Search y Meta cómo bloquean estas aplicaciones ilegales."
+            },
+            "simple": {
+                "fr": "En Europe, les programmes qui enlèvent les vêtements des gens sur une photo sans leur accord sont maintenant interdits par la loi.",
+                "en": "In Europe, programs that strip people's clothes off in a photo without their permission are now against the law.",
+                "es": "En Europa, los programas que quitan la ropa de las personas en una foto sin su permiso ya están prohibidos por ley."
+            },
+            "expert": {
+                "fr": "Les amendes peuvent atteindre 35 millions d'euros ou 7 % du chiffre d'affaires mondial d'une entreprise. La Commission a aussi publié des projets de lignes directrices, ouverts aux retours jusqu'au 8 janvier 2027. Sa vice-présidente Henna Virkkunen qualifie ces deepfakes non consentis de « forme de violence fondée sur le genre » et promet de sanctionner les plateformes qui n'en font pas assez.",
+                "en": "Fines can reach 35 million euros or 7% of a company's global turnover. The Commission has also published draft guidelines, open for feedback until January 8, 2027. Executive Vice-President Henna Virkkunen calls these non-consensual deepfakes 'a form of gender-based violence' and says she will not hesitate to hold platforms accountable.",
+                "es": "Las multas pueden llegar a 35 millones de euros o al 7% de la facturación mundial de una empresa. La Comisión también ha publicado un borrador de directrices, abierto a comentarios hasta el 8 de enero de 2027. Su vicepresidenta ejecutiva, Henna Virkkunen, califica estos deepfakes no consentidos de 'una forma de violencia de género' y promete exigir cuentas a las plataformas que no hagan lo suficiente."
+            }
+        },
+        {
+            "day": "2026-12-02",
+            "actor": "OpenAI",
+            "actorSlug": "chatgpt",
+            "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+            "source": "OpenAI",
+            "sourceKind": "officiel",
+            "title": {
+                "fr": "OpenAI étend ses assistants « dots » à l'Europe et aux abonnements Plus et Business",
+                "en": "OpenAI expands its 'dots' assistants to Europe and to Plus and Business plans",
+                "es": "OpenAI amplía sus asistentes 'dots' a Europa y a los planes Plus y Business"
+            },
+            "summary": {
+                "fr": "OpenAI a annoncé le 2 décembre que ses assistants personnels proactifs « dots », capables de prendre en charge des tâches continues comme surveiller une baisse de prix ou réorganiser un planning, se déploient dans le monde entier sur les formules ChatGPT Plus, Pro, Business Standard et Business Premium, et s'étendent à l'Espace économique européen, au Royaume-Uni et à la Suisse.",
+                "en": "OpenAI announced on December 2 that its proactive personal assistants, dots, which can take on ongoing tasks like tracking a price drop or reorganizing a schedule, are rolling out worldwide on the ChatGPT Plus, Pro, Business Standard and Business Premium plans, and are being extended to the European Economic Area, the UK and Switzerland.",
+                "es": "OpenAI anunció el 2 de diciembre que sus asistentes personales proactivos, los dots, capaces de encargarse de tareas continuas como vigilar una bajada de precio o reorganizar una agenda, se despliegan en todo el mundo en los planes ChatGPT Plus, Pro, Business Standard y Business Premium, y se amplían al Espacio Económico Europeo, el Reino Unido y Suiza."
+            },
+            "simple": {
+                "fr": "Ce robot garde un œil sur tes affaires toute la journée et te prévient quand il trouve quelque chose d'utile.",
+                "en": "This robot helper keeps an eye on your stuff all day and lets you know when it finds something useful.",
+                "es": "Este robot ayudante vigila tus cosas todo el día y te avisa cuando encuentra algo útil."
+            },
+            "expert": {
+                "fr": "Les dots s'appuient sur un annuaire de plus de 10 000 extensions, dont OpenTable, Instacart et DoorDash, et peuvent payer via ChatGPT Wallet, développé avec American Express, Chase, Mastercard et Visa, mais réservé aux abonnés Plus et Pro aux États-Unis. Pour les clients Enterprise, l'essai est gratuit jusqu'au 13 janvier 2027, avant facturation.",
+                "en": "Dots draw on a directory of more than 10,000 plugins, including OpenTable, Instacart and DoorDash, and can pay through ChatGPT Wallet, built with American Express, Chase, Mastercard and Visa, though that is limited to Plus and Pro subscribers in the US. For Enterprise customers, the trial is free until January 13, 2027, before billing starts.",
+                "es": "Los dots se apoyan en un directorio de más de 10 000 extensiones, entre ellas OpenTable, Instacart y DoorDash, y pueden pagar mediante ChatGPT Wallet, desarrollado con American Express, Chase, Mastercard y Visa, aunque limitado a suscriptores Plus y Pro en Estados Unidos. Para los clientes Enterprise, la prueba es gratuita hasta el 13 de enero de 2027, antes de empezar a facturar."
+            }
+        },
+        {
+            "day": "2026-12-01",
+            "actor": "Amazon",
+            "actorSlug": "monde",
+            "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+            "source": "TechCrunch",
+            "sourceKind": "media",
+            "title": {
+                "fr": "Amazon lance Ergo, son premier modèle d'IA à poids ouverts, pour garder les données des entreprises privées",
+                "en": "Amazon launches Ergo, its first open-weight AI model, to keep enterprise data private",
+                "es": "Amazon lanza Ergo, su primer modelo de IA de pesos abiertos, para mantener privados los datos de las empresas"
+            },
+            "summary": {
+                "fr": "Amazon a annoncé le 1er décembre Ergo, son premier modèle d'IA à poids ouverts développé en interne, doté de 1 100 milliards de paramètres et conçu pour les tâches longues des agents. Il tourne sur l'infrastructure d'Amazon afin que les prompts et données des entreprises restent privés, sans passer par un fournisseur tiers.",
+                "en": "Amazon unveiled Ergo on December 1, its first in-house open-weight AI model, with 1.1 trillion parameters and built for long, multi-step agent tasks. It runs on Amazon's own infrastructure so enterprise prompts and data stay private instead of passing through a third-party provider.",
+                "es": "Amazon presentó el 1 de diciembre Ergo, su primer modelo de IA de pesos abiertos desarrollado internamente, con 1,1 billones de parámetros y diseñado para las tareas largas de los agentes. Funciona en la infraestructura de Amazon para que los datos y las peticiones de las empresas se mantengan privados, sin pasar por un proveedor externo."
+            },
+            "simple": {
+                "fr": "Si une entreprise demande de l'aide à l'IA d'Amazon, ses informations secrètes restent chez Amazon au lieu d'être vues par une autre société.",
+                "en": "When a company asks Amazon's AI for help, its secret information stays with Amazon instead of being seen by another company.",
+                "es": "Cuando una empresa pide ayuda a la IA de Amazon, su información secreta se queda en Amazon en vez de ser vista por otra empresa."
+            },
+            "expert": {
+                "fr": "Sur la puce Trainium3 d'Amazon, Ergo dépasse 400 jetons par seconde en usage standard et jusqu'à 2 200 en mode turbo. Le vice-président AWS Ron Diamant explique que les clients veulent avant tout garder leurs prompts privés. Claude et GPT restent disponibles sur AWS, mais ce projet de six mois cible les tâches où rapidité et coût comptent le plus.",
+                "en": "On Amazon's Trainium3 chip, Ergo exceeds 400 tokens per second in standard use and up to 2,200 in turbo mode. AWS vice president Ron Diamant says customers mainly want to keep their prompts private. Claude and GPT remain available on AWS, but this six-month project targets tasks where speed and cost matter most.",
+                "es": "En el chip Trainium3 de Amazon, Ergo supera los 400 tokens por segundo en uso estándar y llega a 2200 en modo turbo. El vicepresidente de AWS Ron Diamant explica que los clientes quieren sobre todo mantener privadas sus peticiones. Claude y GPT siguen disponibles en AWS, pero este proyecto de seis meses apunta a tareas donde la velocidad y el coste importan más."
+            }
+        },
         {
             "day": "2026-11-30",
             "actor": "Anthropic",
@@ -1436,357 +1692,97 @@
                 "en": "The LiveKit-based voice agent SDK chains listening, reasoning, tool calls and speech into one real-time streaming pipeline, aimed at uses like verifying an identity or booking an appointment mid-call. The models are available through Mistral's API or self-hosted, starting at $0.0035 per minute for batch transcription.",
                 "es": "El SDK de agente de voz, basado en LiveKit, encadena escucha, razonamiento, llamadas a herramientas y respuesta en un pipeline de streaming en tiempo real, para usos como verificar una identidad o reservar una cita durante una llamada. Los modelos están disponibles vía la API de Mistral o autoalojados, desde 0,0035 dólares por minuto en transcripción por lotes."
             }
-        },
-        {
-            "day": "2026-10-19",
-            "actor": {
-                "fr": "Europe",
-                "en": "Europe",
-                "es": "Europa"
-            },
-            "actorSlug": "europe",
-            "url": "https://digital-strategy.ec.europa.eu/en/library/first-harmonised-standard-supporting-ai-act-published-official-journal",
-            "source": "Commission européenne",
-            "sourceKind": "officiel",
-            "title": {
-                "fr": "L’Union européenne publie la première norme harmonisée pour accompagner le règlement sur l’IA",
-                "en": "The EU publishes the first harmonised standard supporting the AI Act",
-                "es": "La Unión Europea publica la primera norma armonizada para acompañar el reglamento de IA"
-            },
-            "summary": {
-                "fr": "La Commission européenne a publié au Journal officiel la première norme harmonisée destinée à faciliter l’application du règlement européen sur l’intelligence artificielle, entré progressivement en vigueur depuis 2024.",
-                "en": "The European Commission published in the Official Journal the first harmonised standard meant to help apply the EU's AI Act, which has been phasing in since 2024.",
-                "es": "La Comisión Europea publicó en el Diario Oficial la primera norma armonizada destinada a facilitar la aplicación del reglamento europeo de inteligencia artificial, vigente de forma progresiva desde 2024."
-            },
-            "simple": {
-                "fr": "L’Europe a écrit une nouvelle règle du jeu officielle pour aider les entreprises à bien respecter sa grande loi sur l’intelligence artificielle.",
-                "en": "Europe wrote an official new rulebook page to help companies properly follow its big law on artificial intelligence.",
-                "es": "Europa escribió una nueva página oficial de reglas para ayudar a las empresas a cumplir bien su gran ley sobre inteligencia artificial."
-            },
-            "expert": {
-                "fr": "Une norme harmonisée offre aux entreprises une présomption de conformité : s’y conformer suffit à prouver le respect du règlement, sans démonstration juridique au cas par cas. Son adoption, plus de deux ans après l’entrée en vigueur du texte, illustre la lenteur du chantier normatif européen, alors que les obligations les plus strictes pour les systèmes à haut risque doivent encore s’appliquer pleinement.",
-                "en": "A harmonised standard gives companies a presumption of conformity: following it is enough to prove compliance with the regulation, without a case-by-case legal demonstration. Its adoption, more than two years after the law took effect, shows how slow the EU's standard-setting work has been, while the strictest obligations for high-risk systems still await full application.",
-                "es": "Una norma armonizada da a las empresas una presunción de conformidad: seguirla basta para demostrar el cumplimiento del reglamento, sin una justificación legal caso por caso. Su adopción, más de dos años después de la entrada en vigor de la ley, muestra la lentitud del trabajo normativo europeo, mientras las obligaciones más estrictas para los sistemas de alto riesgo aún deben aplicarse plenamente."
-            }
-        },
-        {
-            "day": "2026-10-19",
-            "actor": "Nvidia",
-            "actorSlug": "monde",
-            "url": "https://techcrunch.com/2026/10/19/nvidia-launches-new-open-models-to-run-agents-in-the-enterprise-and-on-pcs/",
-            "source": "TechCrunch",
-            "sourceKind": "media",
-            "title": {
-                "fr": "Nvidia lance des modèles ouverts pour faire tourner des agents IA en entreprise et sur PC",
-                "en": "Nvidia launches open models to run AI agents in the enterprise and on PCs",
-                "es": "Nvidia lanza modelos abiertos para ejecutar agentes de IA en empresas y en PC"
-            },
-            "summary": {
-                "fr": "Nvidia a dévoilé la famille Nemotron 3.5, des modèles ouverts allant d'un gros modèle pour serveurs d'entreprise jusqu'à de petits modèles capables de tourner localement sur PC.",
-                "en": "Nvidia unveiled the Nemotron 3.5 family, open models ranging from a large enterprise-server model down to small ones that can run locally on PCs.",
-                "es": "Nvidia presentó la familia Nemotron 3.5, modelos abiertos que van desde uno grande para servidores empresariales hasta otros pequeños capaces de funcionar localmente en PC."
-            },
-            "simple": {
-                "fr": "Nvidia a créé des petits cerveaux d'IA que les ordinateurs normaux peuvent faire fonctionner tout seuls, sans passer par un gros ordinateur distant.",
-                "en": "Nvidia built little AI brains that regular computers can run all by themselves, without needing a big computer far away.",
-                "es": "Nvidia creó pequeños cerebros de IA que las computadoras normales pueden hacer funcionar solas, sin depender de una computadora grande y lejana."
-            },
-            "expert": {
-                "fr": "Le modèle phare, Nemotron 3.5 Super VL (120 milliards de paramètres), viserait selon Nvidia l'exactitude de modèles plus gros une fois post-entraîné sur des tâches précises, et affirme devancer Anthropic et OpenAI sur ces usages ciblés. Les versions Bolt tournent localement sur PC avec les puces RTX Spark et DGX Spark, avec Microsoft et Dell. Ces chiffres viennent uniquement de Nvidia.",
-                "en": "The flagship Nemotron 3.5 Super VL (120 billion parameters) reportedly matches larger models' accuracy once post-trained on specific tasks, and Nvidia claims it beats Anthropic and OpenAI on those use cases. The lighter Bolt versions run locally on PCs with RTX Spark and DGX Spark chips, alongside Microsoft and Dell. These numbers come only from Nvidia.",
-                "es": "El modelo insignia, Nemotron 3.5 Super VL (120 000 millones de parámetros), igualaría según Nvidia la precisión de modelos más grandes tras un post-entrenamiento en tareas específicas, y afirma superar a Anthropic y OpenAI en esos usos. Las versiones Bolt funcionan localmente en PC con chips RTX Spark y DGX Spark, junto a Microsoft y Dell. Estas cifras proceden solo de Nvidia."
-            }
-        },
-        {
-            "day": "2026-10-19",
-            "actor": {
-                "fr": "Europe",
-                "en": "Europe",
-                "es": "Europa"
-            },
-            "actorSlug": "europe",
-            "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-            "source": "Commission européenne",
-            "sourceKind": "officiel",
-            "title": {
-                "fr": "L'UE publie sa première norme harmonisée pour l'application du règlement sur l'IA",
-                "en": "The EU publishes its first harmonised standard to apply the AI Act",
-                "es": "La UE publica su primera norma armonizada para aplicar el Reglamento de IA"
-            },
-            "summary": {
-                "fr": "La Commission européenne a publié au Journal officiel la toute première norme technique harmonisée destinée à aider les entreprises à se conformer au règlement européen sur l'IA.",
-                "en": "The European Commission published in the Official Journal the very first harmonised technical standard meant to help companies comply with the EU AI Act.",
-                "es": "La Comisión Europea publicó en el Diario Oficial la primera norma técnica armonizada destinada a ayudar a las empresas a cumplir el Reglamento de IA de la UE."
-            },
-            "simple": {
-                "fr": "L'Europe a écrit sa première vraie règle précise pour que les entreprises sachent comment bien respecter la loi sur l'IA.",
-                "en": "Europe wrote its first really precise rule so companies know exactly how to follow the AI law.",
-                "es": "Europa escribió su primera regla realmente precisa para que las empresas sepan cómo cumplir bien la ley de IA."
-            },
-            "expert": {
-                "fr": "Respecter une norme harmonisée donne aux fournisseurs une présomption de conformité avec le règlement, ce qui simplifie leurs obligations face aux autorités. Cette publication intervient alors que le Bureau de l'IA supervise pleinement depuis août 2026, et que l'« Omnibus IA » a déjà repoussé certaines obligations à 2027-2028. D'autres normes techniques sont attendues.",
-                "en": "Meeting a harmonised standard gives providers a presumption of conformity with the regulation, simplifying their obligations toward regulators. The publication comes as the EU AI Office gained full enforcement powers in August 2026, after the AI Omnibus already pushed some obligations back to 2027-2028. Further technical standards are still expected.",
-                "es": "Cumplir una norma armonizada da a los proveedores una presunción de conformidad con el reglamento, lo que simplifica sus obligaciones ante los reguladores. La publicación llega cuando la Oficina de IA ya supervisa plenamente desde agosto de 2026, tras que el «Omnibus de IA» retrasara obligaciones a 2027-2028. Se esperan más normas técnicas."
-            }
-        },
-        {
-            "day": "2026-10-18",
-            "actor": "Anthropic",
-            "actorSlug": "claude",
-            "url": "https://www.anthropic.com/news/public-benefit-fund",
-            "source": "Anthropic",
-            "sourceKind": "officiel",
-            "title": {
-                "fr": "Anthropic consacre 5 % de ses parts à un fonds d'intérêt public",
-                "en": "Anthropic commits 5% of its shares to a new public benefit fund",
-                "es": "Anthropic destina el 5 % de sus acciones a un fondo de beneficio público"
-            },
-            "summary": {
-                "fr": "Anthropic a annoncé la création d'un fonds d'intérêt public alimenté par 5 % de ses parts, un montant qui pourra encore augmenter avec la valorisation de l'entreprise.",
-                "en": "Anthropic announced a new public benefit fund seeded with 5% of its shares, a stake that can grow further as the company's valuation rises.",
-                "es": "Anthropic anunció un nuevo fondo de beneficio público financiado con el 5 % de sus acciones, una participación que podrá crecer junto con la valoración de la empresa."
-            },
-            "simple": {
-                "fr": "Anthropic va donner une petite part de l'entreprise à un fonds qui aidera les gens, comme une tirelire pour le bien commun.",
-                "en": "Anthropic is giving a small slice of the company to a fund that will help people, like a piggy bank for the greater good.",
-                "es": "Anthropic va a entregar una pequeña parte de la empresa a un fondo que ayudará a la gente, como una hucha para el bien común."
-            },
-            "expert": {
-                "fr": "Le fonds, détenu à 100 % par Anthropic, n'est pas une association 501(c)(3) mais une structure flexible, pouvant financer dons ou versements directs, notamment sur l'impact de l'IA sur l'emploi. Avec les engagements antérieurs des fondateurs, près de 20 % du capital est désormais fléché vers l'intérêt général, sans lobbying ni activité politique.",
-                "en": "The fund is a wholly owned LLC, not a 501(c)(3) nonprofit, giving Anthropic flexibility for large grants or direct payouts, including on AI's labor market impact. Combined with earlier founder pledges, nearly 20% of the company's equity is now earmarked for public benefit, excluding lobbying or political spending.",
-                "es": "El fondo es una LLC propiedad total de Anthropic, no una entidad 501(c)(3), lo que le da flexibilidad para donaciones grandes o pagos directos, incluido el impacto de la IA en el empleo. Junto con los compromisos previos de los fundadores, casi el 20 % del capital queda destinado al bien público, sin financiar lobby ni política."
-            }
-        },
-        {
-            "day": "2026-10-18",
-            "actor": "Character.AI",
-            "actorSlug": "monde",
-            "url": "https://techcrunch.com/2026/10/18/disney-agrees-to-hire-the-majority-of-character-ais-workforce/",
-            "source": "TechCrunch",
-            "sourceKind": "media",
-            "title": {
-                "fr": "Disney récupère la majorité des employés de Character.AI après sa faillite",
-                "en": "Disney to hire the majority of Character.AI's staff after its bankruptcy",
-                "es": "Disney contratará a la mayoría de la plantilla de Character.AI tras su quiebra"
-            },
-            "summary": {
-                "fr": "Le chatbot Character.AI s'est déclaré en faillite début octobre et Disney a accepté d'embaucher au moins 60 de ses salariés, la majorité de l'effectif restant.",
-                "en": "Chatbot startup Character.AI filed for bankruptcy in early October, and Disney has agreed to hire at least 60 employees, the majority of its remaining staff.",
-                "es": "La startup de chatbots Character.AI se declaró en quiebra a principios de octubre, y Disney acordó contratar a al menos 60 empleados, la mayoría de la plantilla restante."
-            },
-            "simple": {
-                "fr": "L'application qui faisait parler des personnages imaginaires a fermé, et Disney a embauché presque toute son équipe.",
-                "en": "The app that let you chat with made-up characters shut down, and Disney hired almost its whole team.",
-                "es": "La aplicación que dejaba hablar con personajes imaginarios cerró, y Disney contrató a casi todo su equipo."
-            },
-            "expert": {
-                "fr": "La faillite évoque des coûts trop élevés malgré une base d'utilisateurs engagée, mais aussi des risques juridiques : une mère attribue à un chatbot le suicide de son fils de 14 ans, et des enquêtes visent la sécurité des mineurs. Disney rachète aussi certains actifs pour 20 millions de dollars via une offre de référence, encore ouverte à surenchère.",
-                "en": "The bankruptcy filing cites high costs despite a large, engaged user base, but also legal exposure: a mother blames a chatbot for her 14-year-old son's suicide, and regulators are investigating child safety. Disney is also acquiring some assets for $20 million through a stalking horse bid that other buyers can still top.",
-                "es": "La quiebra cita costos demasiado altos a pesar de una base de usuarios activa, pero también riesgos legales: una madre culpa a un chatbot del suicidio de su hijo de 14 años, y hay investigaciones sobre la seguridad de los menores. Disney también compra algunos activos por 20 millones de dólares mediante una oferta inicial, aún abierta a mejores ofertas."
-            }
-        },
-        {
-            "day": "2026-10-16",
-            "actor": "Replit",
-            "actorSlug": "monde",
-            "url": "https://techcrunch.com/2026/10/17/replit-is-no-longer-working-with-anthropic-ceo-says/",
-            "source": "TechCrunch",
-            "sourceKind": "media",
-            "title": {
-                "fr": "Replit abandonne Anthropic et fait d'OpenAI son modèle par défaut",
-                "en": "Replit drops Anthropic, makes OpenAI its default model",
-                "es": "Replit abandona a Anthropic y convierte a OpenAI en su modelo por defecto"
-            },
-            "summary": {
-                "fr": "Le patron de Replit affirme que la plateforme de codage par IA n'utilise plus Anthropic et a basculé ses utilisateurs par défaut vers les modèles d'OpenAI, jugés plus performants.",
-                "en": "Replit's CEO says the AI coding platform no longer works with Anthropic and has switched its default users to OpenAI's models, which he says perform better.",
-                "es": "El CEO de Replit afirma que la plataforma de codificación con IA ya no trabaja con Anthropic y ha pasado a sus usuarios por defecto a los modelos de OpenAI, que considera más eficaces."
-            },
-            "simple": {
-                "fr": "Le site qui aide à programmer avec l'IA a changé de robot préféré et a choisi celui d'OpenAI à la place de celui d'Anthropic.",
-                "en": "The site that helps people code with AI switched its favorite robot, picking OpenAI's instead of Anthropic's.",
-                "es": "El sitio que ayuda a programar con IA cambió de robot favorito, y eligió el de OpenAI en lugar del de Anthropic."
-            },
-            "expert": {
-                "fr": "Selon des sources internes, l'accord avec Anthropic serait toujours actif, ce qui contredit la version du PDG Amjad Masad. Les clients gardent la possibilité de choisir Claude, mais comme la plupart gardent le réglage par défaut, le changement pourrait réduire fortement les dépenses de Replit, l'un des cinq plus gros clients d'Anthropic.",
-                "en": "Sources familiar with the partnership dispute CEO Amjad Masad's account, saying the Anthropic deal is still in place. Customers can still pick Claude, but since most keep the default, the switch could sharply cut Replit's spending with Anthropic, previously one of its top five customers. Masad also pointed to enterprise revenue jumping from about 2% to 15% of the total in a year.",
-                "es": "Fuentes cercanas al acuerdo rechazan la versión del CEO Amjad Masad y afirman que la alianza con Anthropic sigue vigente. Los clientes todavía pueden elegir Claude, pero como la mayoría mantiene la opción por defecto, el cambio podría reducir mucho el gasto de Replit con Anthropic, antes uno de sus cinco mayores clientes. Masad también señaló que los ingresos empresariales pasaron del 2 % al 15 % en un año."
-            }
-        },
-        {
-            "day": "2026-10-15",
-            "actor": "Meta",
-            "actorSlug": "meta-ai",
-            "url": "https://techcrunch.com/2026/10/15/meta-launches-an-open-weight-model-that-runs-on-macs/",
-            "source": "TechCrunch",
-            "sourceKind": "media",
-            "title": {
-                "fr": "Meta lance Muse Spark Open, un modèle ouvert capable de tourner sur un Mac",
-                "en": "Meta launches Muse Spark Open, an open-weight model that runs on a Mac",
-                "es": "Meta lanza Muse Spark Open, un modelo abierto capaz de funcionar en una Mac"
-            },
-            "summary": {
-                "fr": "Meta a publié Muse Spark Open, présenté comme le modèle ouvert le plus performant des États-Unis, multimodal et conçu pour le code et les tâches d'agents.",
-                "en": "Meta released Muse Spark Open, billed as the most capable open-weight model from the US, natively multimodal and built for coding and agentic tasks.",
-                "es": "Meta publicó Muse Spark Open, presentado como el modelo abierto más potente de Estados Unidos, multimodal de forma nativa y pensado para programar y tareas de agentes."
-            },
-            "simple": {
-                "fr": "Meta a sorti un cerveau d'IA géant si puissant qu'il faut un super-ordinateur Apple très costaud pour le faire tourner chez soi.",
-                "en": "Meta released a giant AI brain so powerful that you need a really beefy Apple computer to run it at home.",
-                "es": "Meta lanzó un cerebro de IA tan potente que hace falta una computadora Apple muy robusta para hacerlo funcionar en casa."
-            },
-            "expert": {
-                "fr": "Avec 816 milliards de paramètres et une fenêtre de contexte de 1 million de tokens, Muse Spark Open exige au moins 1 To de RAM et tourne surtout sur un Mac Studio avec puce M5 Ultra, réservé à un usage professionnel. Meta l'associe à Muse Code, son terminal de codage par IA. Les scores avancés viennent uniquement des évaluations de Meta.",
-                "en": "With 816 billion parameters and a 1 million token context window, Muse Spark Open needs at least 1TB of RAM and mainly runs on a Mac Studio with the M5 Ultra chip, out of reach for most hobbyists. Meta pairs it with Muse Code, its AI coding terminal. The performance claims come only from Meta's own evaluations.",
-                "es": "Con 816 000 millones de parámetros y una ventana de contexto de 1 millón de tokens, Muse Spark Open necesita al menos 1 TB de RAM y funciona sobre todo en una Mac Studio con chip M5 Ultra, fuera del alcance de la mayoría. Meta lo combina con Muse Code, su terminal de codificación. Las cifras de rendimiento provienen solo de las evaluaciones de Meta."
-            }
-        },
-        {
-            "day": "2026-10-15",
-            "actor": "Anthropic",
-            "actorSlug": "claude",
-            "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
-            "source": "Anthropic",
-            "sourceKind": "officiel",
-            "title": {
-                "fr": "Anthropic donne à des évaluateurs indépendants un accès quasi interne à ses systèmes",
-                "en": "Anthropic gives independent evaluators near-employee access to its systems",
-                "es": "Anthropic da a evaluadores independientes un acceso casi interno a sus sistemas"
-            },
-            "summary": {
-                "fr": "Anthropic accorde à une équipe de six personnes de l'organisation METR un accès proche de celui d'un salarié, avec matériel, bureaux et outils internes, pour évaluer ses risques de sécurité.",
-                "en": "Anthropic is giving a six-person team from the evaluator METR near-employee access, including company hardware, offices, and internal tools, to assess its safety risks.",
-                "es": "Anthropic otorga a un equipo de seis personas del evaluador METR un acceso casi de empleado, con equipo, oficinas y herramientas internas, para evaluar sus riesgos de seguridad."
-            },
-            "simple": {
-                "fr": "Anthropic a invité des enquêteurs extérieurs à vivre presque comme des employés, pour vérifier que son IA ne devient pas dangereuse.",
-                "en": "Anthropic invited outside investigators to live almost like employees, to check that its AI isn't turning dangerous.",
-                "es": "Anthropic invitó a investigadores externos a vivir casi como empleados, para comprobar que su IA no se está volviendo peligrosa."
-            },
-            "expert": {
-                "fr": "Comparée à la supervision bancaire, où des inspecteurs sont installés dans les grandes banques, cette ouverture exclut les données clients, le secret professionnel et l'architecture des modèles. METR publiera son analyse sans veto d'Anthropic, qui peut seulement exiger des caviardages prédéfinis. D'autres évaluateurs, comme SecureBio, n'ont qu'un accès plus limité.",
-                "en": "Compared to bank supervision, where examiners sit inside the largest banks, this access still excludes customer data, privileged material, and model architecture details. METR will publish its analysis without an Anthropic veto, though the company can require predefined redactions. Other evaluators, like SecureBio, currently have more limited access.",
-                "es": "En comparación con la supervisión bancaria, donde los inspectores se instalan dentro de los bancos, este acceso excluye los datos de clientes, el secreto profesional y la arquitectura de los modelos. METR publicará su análisis sin veto de Anthropic, que solo puede exigir tachados predefinidos. Otros evaluadores, como SecureBio, tienen por ahora un acceso más limitado."
-            }
-        },
-        {
-            "day": "2026-10-13",
-            "actor": "OpenAI",
-            "actorSlug": "chatgpt",
-            "url": "https://techcrunch.com/2026/10/13/fbi-arrests-openai-employee-accused-of-planting-hidden-recording-device-in-conference-room/",
-            "source": "TechCrunch",
-            "sourceKind": "media",
-            "title": {
-                "fr": "Le FBI arrête un employé d'OpenAI accusé d'avoir caché un micro dans une salle de réunion",
-                "en": "FBI arrests OpenAI employee accused of hiding a bug in a conference room",
-                "es": "El FBI detiene a un empleado de OpenAI acusado de esconder un micrófono en una sala de reuniones"
-            },
-            "summary": {
-                "fr": "OpenAI a découvert un dispositif d'écoute caché dans la télévision d'une salle de réunion exécutive et a fait arrêter l'employé soupçonné de l'avoir installé.",
-                "en": "OpenAI discovered a hidden listening device inside a TV in an executive conference room and had the employee suspected of planting it arrested.",
-                "es": "OpenAI descubrió un dispositivo de escucha oculto dentro del televisor de una sala de reuniones ejecutiva e hizo arrestar al empleado sospechoso de haberlo instalado."
-            },
-            "simple": {
-                "fr": "Quelqu'un avait caché un petit micro espion dans la télé d'une salle de réunion, et la police l'a attrapé.",
-                "en": "Someone had hidden a tiny spy microphone inside a meeting room TV, and the police caught him.",
-                "es": "Alguien había escondido un pequeño micrófono espía dentro del televisor de una sala de reuniones, y la policía lo atrapó."
-            },
-            "expert": {
-                "fr": "L'employé, Abdulrahman Alfozan, aurait glissé l'appareil, à chiffrement avancé, dans un port USB derrière un téléviseur pour intercepter des communications orales sans autorisation. Le FBI évoque une tentative de capter des échanges sur la « super intelligence » d'OpenAI. Aucune preuve de vol de poids de modèle ou de données clients ; il risque jusqu'à cinq ans de prison.",
-                "en": "Employee Abdulrahman Alfozan allegedly slipped the device, with advanced encryption, into a USB port behind a TV to intercept oral communications without authorization. The FBI says the scheme aimed to capture discussions about OpenAI's super intelligence work. No evidence model weights or customer data were stolen; he faces up to five years in prison.",
-                "es": "El empleado, Abdulrahman Alfozan, habría colocado el dispositivo, con cifrado avanzado, en un puerto USB detrás de un televisor para interceptar comunicaciones orales sin autorización. El FBI dice que el plan buscaba captar conversaciones sobre el trabajo de OpenAI en superinteligencia. Sin pruebas de robo de datos; podría enfrentar hasta cinco años de prisión."
-            }
         }
     ],
     "quiz": [
         {
             "q": {
-                "fr": "Pourquoi Anthropic a-t-il mis son nouveau robot IA en pause ?",
-                "en": "Why did Anthropic pause its new AI robot?",
-                "es": "¿Por qué Anthropic puso en pausa su nuevo robot de IA?"
+                "fr": "Quand le robot Muse de Meta achète quelque chose pour toi, comment paie-t-il ?",
+                "en": "When Meta's robot helper Muse buys something for you, how does it pay?",
+                "es": "Cuando el robot Muse de Meta compra algo por ti, ¿cómo paga?"
             },
             "choices": [
                 {
-                    "fr": "Pour le rendre plus sûr avant de continuer",
-                    "en": "To make it safer before continuing",
-                    "es": "Para hacerlo más seguro antes de seguir"
+                    "fr": "Avec une carte bancaire volée",
+                    "en": "With a stolen bank card",
+                    "es": "Con una tarjeta bancaria robada"
                 },
                 {
-                    "fr": "Parce qu'il était cassé et ne fonctionnait plus",
-                    "en": "Because it was broken and stopped working",
-                    "es": "Porque estaba roto y dejó de funcionar"
+                    "fr": "Avec une carte spéciale créée juste pour cet achat",
+                    "en": "With a special card created just for that purchase",
+                    "es": "Con una tarjeta especial creada solo para esa compra"
                 },
                 {
-                    "fr": "Pour économiser de l'électricité pendant l'hiver",
-                    "en": "To save electricity during winter",
-                    "es": "Para ahorrar electricidad en invierno"
-                }
-            ],
-            "answer": 0,
-            "why": {
-                "fr": "L'article explique qu'Anthropic a retardé l'entraînement six semaines pour améliorer la sécurité, pas parce que l'IA était cassée ou pour économiser de l'énergie.",
-                "en": "The news explains Anthropic delayed training for six weeks to improve safety, not because the AI broke or to save energy.",
-                "es": "La noticia explica que Anthropic retrasó el entrenamiento seis semanas para mejorar la seguridad, no porque estuviera roto ni para ahorrar energía."
-            }
-        },
-        {
-            "q": {
-                "fr": "Que permet le nouveau réglage lancé par Google ?",
-                "en": "What does Google's new setting allow?",
-                "es": "¿Qué permite el nuevo ajuste de Google?"
-            },
-            "choices": [
-                {
-                    "fr": "Supprimer totalement son compte Google",
-                    "en": "Deleting your Google account entirely",
-                    "es": "Eliminar la cuenta de Google por completo"
-                },
-                {
-                    "fr": "Garder son historique de recherche sans qu'il entraîne l'IA",
-                    "en": "Keeping search history without it training the AI",
-                    "es": "Conservar el historial de búsqueda sin que entrene a la IA"
-                },
-                {
-                    "fr": "Payer pour que Google n'affiche plus de publicité",
-                    "en": "Paying so Google shows no more ads",
-                    "es": "Pagar para que Google no muestre más anuncios"
+                    "fr": "En demandant à un vendeur humain de payer",
+                    "en": "By asking a human shop assistant to pay",
+                    "es": "Pidiendo a un vendedor humano que pague"
                 }
             ],
             "answer": 1,
             "why": {
-                "fr": "Selon l'article, Google a créé un réglage séparé qui permet de conserver son historique de recherche sans qu'il alimente l'entraînement de ses modèles d'IA génératifs.",
-                "en": "The article says Google created a standalone setting that lets people keep their search history without it feeding its generative AI training.",
-                "es": "El artículo dice que Google creó un ajuste independiente que permite conservar el historial de búsqueda sin que alimente el entrenamiento de su IA generativa."
+                "fr": "Muse paie via Link, le portefeuille de Stripe, qui crée une carte à usage unique valable pour un seul marchand et un seul montant.",
+                "en": "Muse pays through Link, Stripe's wallet, which creates a single-use card valid for one merchant and one amount.",
+                "es": "Muse paga mediante Link, el monedero de Stripe, que crea una tarjeta de un solo uso válida para un único comercio y un único importe."
             }
         },
         {
             "q": {
-                "fr": "Sur quoi Clipstral de Mistral AI devance-t-il Qwen3-VL-Embedding-2B selon les benchmarks ?",
-                "en": "What does Mistral AI's Clipstral outperform Qwen3-VL-Embedding-2B on, per the benchmarks?",
-                "es": "¿En qué supera Clipstral de Mistral AI a Qwen3-VL-Embedding-2B, según los benchmarks?"
+                "fr": "Avec Gemini 4 Live, de combien Google a-t-il réduit le temps avant la première réponse audio par rapport à la version précédente ?",
+                "en": "With Gemini 4 Live, how much faster is Google's time to first audio response compared to the previous version?",
+                "es": "Con Gemini 4 Live, ¿cuánto ha reducido Google el tiempo hasta la primera respuesta de audio respecto a la versión anterior?"
             },
             "choices": [
                 {
-                    "fr": "Le nombre total de paramètres du modèle",
-                    "en": "The model's total parameter count",
-                    "es": "El número total de parámetros del modelo"
+                    "fr": "Environ deux fois plus vite",
+                    "en": "About twice as fast",
+                    "es": "Unas dos veces más rápido"
                 },
                 {
-                    "fr": "Générer du texte en français uniquement",
-                    "en": "Generating text in French only",
-                    "es": "Generar texto solo en francés"
+                    "fr": "À peine plus vite qu'avant",
+                    "en": "Barely faster than before",
+                    "es": "Apenas más rápido que antes"
                 },
                 {
-                    "fr": "La recherche d'images et de vidéos",
-                    "en": "Image and video retrieval",
-                    "es": "Recuperación de imágenes y vídeos"
+                    "fr": "Plus de trois fois plus vite",
+                    "en": "More than three times faster",
+                    "es": "Más de tres veces más rápido"
                 }
             ],
             "answer": 2,
             "why": {
-                "fr": "L'article indique que Clipstral obtient 80,2 % contre 77,5 % en recherche d'images et 64,0 % contre 61,9 % en recherche de vidéos face à Qwen3-VL-Embedding-2B.",
-                "en": "The article reports Clipstral scoring 80.2% vs. 77.5% on image retrieval and 64.0% vs. 61.9% on video retrieval against Qwen3-VL-Embedding-2B.",
-                "es": "El artículo señala que Clipstral obtiene 80,2% frente a 77,5% en recuperación de imágenes y 64,0% frente a 61,9% en recuperación de vídeos frente a Qwen3-VL-Embedding-2B."
+                "fr": "Le délai avant la première réponse audio de Gemini 4 Live tombe à 0,39 seconde, plus de trois fois plus vite que Gemini 3.8 Live.",
+                "en": "Gemini 4 Live's time to first audio response drops to 0.39 seconds, more than three times faster than Gemini 3.8 Live.",
+                "es": "El tiempo hasta la primera respuesta de audio de Gemini 4 Live baja a 0,39 segundos, más de tres veces más rápido que Gemini 3.8 Live."
+            }
+        },
+        {
+            "q": {
+                "fr": "Selon MiniMax, quel est le prix de sortie de son modèle M4 par million de jetons sur l'API ?",
+                "en": "According to MiniMax, what is the output price of its M4 model per million tokens on the API?",
+                "es": "Según MiniMax, ¿cuál es el precio de salida de su modelo M4 por millón de tokens en la API?"
+            },
+            "choices": [
+                {
+                    "fr": "3,10 dollars",
+                    "en": "$3.10",
+                    "es": "3,10 dólares"
+                },
+                {
+                    "fr": "10 dollars, comme GPT-6.2 Sol",
+                    "en": "$10, like GPT-6.2 Sol",
+                    "es": "10 dólares, como GPT-6.2 Sol"
+                },
+                {
+                    "fr": "20 dollars, comme Claude Opus 5.5",
+                    "en": "$20, like Claude Opus 5.5",
+                    "es": "20 dólares, como Claude Opus 5.5"
+                }
+            ],
+            "answer": 0,
+            "why": {
+                "fr": "MiniMax facture M4 à 0,80 dollar en entrée et 3,10 dollars en sortie par million de jetons, bien moins cher que ses rivaux occidentaux.",
+                "en": "MiniMax prices M4 at $0.80 for input and $3.10 for output per million tokens, far cheaper than its Western rivals.",
+                "es": "MiniMax cobra por M4 0,80 dólares de entrada y 3,10 dólares de salida por millón de tokens, mucho más barato que sus rivales occidentales."
             }
         }
     ]
